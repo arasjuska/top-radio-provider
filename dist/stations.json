@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:41:04.822Z",
+  "generatedAt": "2026-12-10T03:19:29.012Z",
   "provider": "Top Radio Provider",
   "policy": {
     "qualityFirst": true,
@@ -14,9 +14,9 @@
   },
   "stats": {
     "stations": 97,
-    "playable": 83,
-    "offline": 14,
-    "verifiedStreams": 209
+    "playable": 90,
+    "offline": 7,
+    "verifiedStreams": 217
   },
   "stations": [
     {
@@ -44,9 +44,9 @@
         "source": "official",
         "identityConfidence": 100,
         "finalUrl": "https://stream-live.lrt.lt/radio_radijas/320k/lrt_radijas.m3u8",
-        "latencyMs": 174,
-        "verifiedAt": "2026-12-09T11:39:46.579Z",
-        "score": 94965
+        "latencyMs": 475,
+        "verifiedAt": "2026-12-10T03:18:27.449Z",
+        "score": 94905
       },
       "fallbacks": [
         {
@@ -58,16 +58,16 @@
           "identityConfidence": 92,
           "stationuuid": "9d7164f4-a886-4b05-be3c-f54229e443f4",
           "finalUrl": "https://stream-live.lrt.lt/radijas/stream03/streamPlaylist.m3u8",
-          "latencyMs": 859,
-          "verifiedAt": "2026-12-09T11:39:46.405Z",
-          "score": 23788
+          "latencyMs": 417,
+          "verifiedAt": "2026-12-10T03:18:26.974Z",
+          "score": 23877
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:46.579Z",
+      "verifiedAt": "2026-12-10T03:18:27.449Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lrt-radijas.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lrt-radijas.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.lrt.lt/favicon.ico"
     },
@@ -95,9 +95,9 @@
         "source": "official",
         "identityConfidence": 100,
         "finalUrl": "https://stream-live.lrt.lt/radio_opus/320k/lrt_opus.m3u8",
-        "latencyMs": 573,
-        "verifiedAt": "2026-12-09T11:39:46.922Z",
-        "score": 95485
+        "latencyMs": 162,
+        "verifiedAt": "2026-12-10T03:18:27.419Z",
+        "score": 95568
       },
       "fallbacks": [
         {
@@ -109,16 +109,16 @@
           "identityConfidence": 92,
           "stationuuid": "3ec0a854-2e08-4cac-b2d1-5c418a87a4a1",
           "finalUrl": "https://stream-live.lrt.lt/opus/stream03/streamPlaylist.m3u8",
-          "latencyMs": 835,
-          "verifiedAt": "2026-12-09T11:39:46.348Z",
-          "score": 23793
+          "latencyMs": 663,
+          "verifiedAt": "2026-12-10T03:18:27.257Z",
+          "score": 23827
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:46.922Z",
+      "verifiedAt": "2026-12-10T03:18:27.419Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lrt-opus.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lrt-opus.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.lrt.lt/favicon.ico"
     },
@@ -136,44 +136,44 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://stream.m-1.fm/m1/mp3",
+        "url": "http://radio.m-1.fm/m1/mp3",
+        "source": "iprd",
+        "identityConfidence": 94,
+        "finalUrl": "http://radio.m-1.fm/m1/mp3",
         "codec": "MP3",
-        "bitrate": 448,
-        "sampling": 32000,
+        "bitrate": 192,
+        "sampling": 44100,
         "bitDepth": 0,
         "hls": 0,
-        "trusted": true,
-        "official": true,
-        "source": "official",
-        "identityConfidence": 100,
-        "finalUrl": "https://stream.m-1.fm/m1/mp3",
         "icyName": "Omnia.9",
-        "latencyMs": 1935,
-        "verifiedAt": "2026-12-09T11:39:50.837Z",
-        "score": 98013
+        "latencyMs": 764,
+        "verifiedAt": "2026-12-10T03:18:30.895Z",
+        "score": 69667
       },
       "fallbacks": [
         {
-          "url": "http://radio.m-1.fm/m1/mp3",
-          "source": "iprd",
-          "identityConfidence": 94,
-          "finalUrl": "http://radio.m-1.fm/m1/mp3",
+          "url": "https://stream.m-1.fm/m1/mp3",
           "codec": "MP3",
-          "bitrate": 192,
-          "sampling": 44100,
+          "bitrate": 128,
+          "sampling": 16000,
           "bitDepth": 0,
           "hls": 0,
+          "trusted": true,
+          "official": true,
+          "source": "official",
+          "identityConfidence": 100,
+          "finalUrl": "https://stream.m-1.fm/m1/mp3",
           "icyName": "Omnia.9",
-          "latencyMs": 909,
-          "verifiedAt": "2026-12-09T11:39:51.746Z",
-          "score": 69638
+          "latencyMs": 1248,
+          "verifiedAt": "2026-12-10T03:18:30.131Z",
+          "score": 66150
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:39:52.583Z",
+      "verifiedAt": "2026-12-10T03:18:31.084Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-m1.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-m1.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://m1play.15min.lt/favicon.ico?favicon.2luq-k68u0s5v.ico?dpl=e0d104ce736b51d15e33ec7b7f0bd004d6a22a45"
     },
@@ -193,7 +193,7 @@
       "best": {
         "url": "https://radio.m-1.fm/m1plius/aacp64",
         "codec": "AAC",
-        "bitrate": 198,
+        "bitrate": 194,
         "hls": 0,
         "source": "radio-browser",
         "identityConfidence": 100,
@@ -202,9 +202,9 @@
         "sampling": 48000,
         "bitDepth": 0,
         "icyName": "M1 Plius",
-        "latencyMs": 2307,
-        "verifiedAt": "2026-12-09T11:39:47.646Z",
-        "score": 79139
+        "latencyMs": 1446,
+        "verifiedAt": "2026-12-10T03:18:27.853Z",
+        "score": 78911
       },
       "fallbacks": [
         {
@@ -220,9 +220,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://stream.m-1.fm/m1plius/mp3",
           "icyName": "M1 Plius",
-          "latencyMs": 1463,
-          "verifiedAt": "2026-12-09T11:39:50.970Z",
-          "score": 72507
+          "latencyMs": 993,
+          "verifiedAt": "2026-12-10T03:18:29.846Z",
+          "score": 72601
         },
         {
           "url": "http://radio.m-1.fm/m1plius/mp3",
@@ -237,16 +237,16 @@
           "identityConfidence": 100,
           "finalUrl": "http://radio.m-1.fm/m1plius/mp3",
           "icyName": "M1 Plius",
-          "latencyMs": 1861,
-          "verifiedAt": "2026-12-09T11:39:49.507Z",
-          "score": 72428
+          "latencyMs": 1000,
+          "verifiedAt": "2026-12-10T03:18:28.853Z",
+          "score": 72600
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:39:52.853Z",
+      "verifiedAt": "2026-12-10T03:18:30.417Z",
       "tags": "uab m-1",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-m1-plius.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-m1-plius.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://m1play.15min.lt/favicon.ico?favicon.2luq-k68u0s5v.ico?dpl=e0d104ce736b51d15e33ec7b7f0bd004d6a22a45"
     },
@@ -266,7 +266,7 @@
       "best": {
         "url": "https://stream.m-1.fm/lietus/aacp64",
         "codec": "AAC",
-        "bitrate": 187,
+        "bitrate": 195,
         "sampling": 48000,
         "bitDepth": 0,
         "hls": 0,
@@ -276,16 +276,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.m-1.fm/lietus/aacp64",
         "icyName": "Lietus",
-        "latencyMs": 2632,
-        "verifiedAt": "2026-12-09T11:39:49.994Z",
-        "score": 81774
+        "latencyMs": 1516,
+        "verifiedAt": "2026-12-10T03:18:29.779Z",
+        "score": 82797
       },
       "fallbacks": [
         {
           "url": "http://radio.m-1.fm/lietus/mp3",
           "codec": "MP3",
-          "bitrate": 192,
-          "sampling": 44100,
+          "bitrate": 176,
+          "sampling": 16000,
           "bitDepth": 0,
           "hls": 0,
           "trusted": true,
@@ -294,9 +294,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://radio.m-1.fm/lietus/mp3",
           "icyName": "Lietus",
-          "latencyMs": 1504,
-          "verifiedAt": "2026-12-09T11:39:53.034Z",
-          "score": 72499
+          "latencyMs": 751,
+          "verifiedAt": "2026-12-10T03:18:31.980Z",
+          "score": 71050
         },
         {
           "url": "https://stream.m-1.fm/lietus/mp3",
@@ -310,16 +310,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Lietus",
-          "latencyMs": 1351,
-          "verifiedAt": "2026-12-09T11:39:51.346Z",
-          "score": 68730
+          "latencyMs": 1255,
+          "verifiedAt": "2026-12-10T03:18:31.034Z",
+          "score": 68749
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:39:53.035Z",
+      "verifiedAt": "2026-12-10T03:18:31.980Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lietus.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-lietus.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://m1play.15min.lt/favicon.ico?favicon.2luq-k68u0s5v.ico?dpl=e0d104ce736b51d15e33ec7b7f0bd004d6a22a45"
     },
@@ -349,16 +349,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream2.rc.lt/rc128.mp3",
         "icyName": "RC",
-        "latencyMs": 1329,
-        "verifiedAt": "2026-12-09T11:39:46.670Z",
-        "score": 66134
+        "latencyMs": 1639,
+        "verifiedAt": "2026-12-10T03:18:27.982Z",
+        "score": 66072
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:47.742Z",
+      "verifiedAt": "2026-12-10T03:18:28.909Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-radiocentras.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-radiocentras.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://rczipbucket.s3.eu-north-1.amazonaws.com/rc/1665234650.jpg"
     },
@@ -387,9 +387,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream2.zipfm.lt/zipfm128.mp3",
         "icyName": "ZIP FM",
-        "latencyMs": 1754,
-        "verifiedAt": "2026-12-09T11:39:47.240Z",
-        "score": 66049
+        "latencyMs": 1652,
+        "verifiedAt": "2026-12-10T03:18:28.275Z",
+        "score": 66070
       },
       "fallbacks": [
         {
@@ -404,16 +404,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "ZIP FM",
-          "latencyMs": 2118,
-          "verifiedAt": "2026-12-09T11:39:49.359Z",
-          "score": 62176
+          "latencyMs": 1315,
+          "verifiedAt": "2026-12-10T03:18:29.590Z",
+          "score": 62337
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:49.359Z",
+      "verifiedAt": "2026-12-10T03:18:29.590Z",
       "tags": "pop music",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-zip-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-zip-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://zipfm.lt/media/site-icons/zipfm/favicon-32.png?v=1789027017"
     },
@@ -431,7 +431,7 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://n02-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABolqjaVsAw3zxr_5Y8aT_Xg",
+        "url": "https://n04-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABol3-yNIAnrnzw-4YVSpcLw",
         "codec": "AAC",
         "bitrate": 89,
         "sampling": 24000,
@@ -441,34 +441,34 @@
         "official": false,
         "source": "curated",
         "identityConfidence": 100,
-        "finalUrl": "https://n02-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABolqjaVsAw3zxr_5Y8aT_Xg",
+        "finalUrl": "https://n04-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABol3-yNIAnrnzw-4YVSpcLw",
         "icyName": "f31w7e0fveuvv",
-        "latencyMs": 4930,
-        "verifiedAt": "2026-12-09T11:39:52.545Z",
-        "score": 70014
+        "latencyMs": 3961,
+        "verifiedAt": "2026-12-10T03:18:32.303Z",
+        "score": 70208
       },
       "fallbacks": [
         {
-          "url": "https://n01-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABolqjfC8AwYbdT7mjFtZmVQ",
+          "url": "https://n04-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABol3-2r8Aqz-W3wi-HY52yQ",
           "source": "iprd",
           "identityConfidence": 94,
-          "finalUrl": "https://n01-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABolqjfC8AwYbdT7mjFtZmVQ",
+          "finalUrl": "https://n04-us1.rcs.revma.com/f31w7e0fveuvv?rj-ttl=5&rj-tok=AAABol3-2r8Aqz-W3wi-HY52yQ",
           "codec": "AAC",
           "bitrate": 89,
           "sampling": 24000,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "f31w7e0fveuvv",
-          "latencyMs": 4821,
-          "verifiedAt": "2026-12-09T11:39:57.366Z",
-          "score": 68556
+          "latencyMs": 4566,
+          "verifiedAt": "2026-12-10T03:18:36.870Z",
+          "score": 68607
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:39:57.366Z",
+      "verifiedAt": "2026-12-10T03:18:36.870Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-power-hit-radio.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-power-hit-radio.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.powerhitradio.lt/pimg/Site/powerhitradio.ico"
     },
@@ -489,7 +489,7 @@
         "url": "https://stream1.relaxfm.lt/relaxfm128.mp3",
         "codec": "MP3",
         "bitrate": 128,
-        "sampling": 44100,
+        "sampling": 48000,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
@@ -498,9 +498,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream1.relaxfm.lt/relaxfm128.mp3",
         "icyName": "RELAX FM",
-        "latencyMs": 1457,
-        "verifiedAt": "2026-12-09T11:39:46.937Z",
-        "score": 66109
+        "latencyMs": 1651,
+        "verifiedAt": "2026-12-10T03:18:28.258Z",
+        "score": 66070
       },
       "fallbacks": [
         {
@@ -515,16 +515,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "RELAX FM",
-          "latencyMs": 1840,
-          "verifiedAt": "2026-12-09T11:39:48.777Z",
-          "score": 62232
+          "latencyMs": 1207,
+          "verifiedAt": "2026-12-10T03:18:29.465Z",
+          "score": 62359
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:48.777Z",
+      "verifiedAt": "2026-12-10T03:18:29.466Z",
       "tags": "pop",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-relax-fm.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-relax-fm.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://relaxfm.lt/wp-content/uploads/2026/06/cropped-favicon-relax-fm-180x180.webp"
     },
@@ -544,8 +544,8 @@
       "best": {
         "url": "https://stream2.rockfm.lt/crf128.mp3",
         "codec": "MP3",
-        "bitrate": 128,
-        "sampling": 48000,
+        "bitrate": 160,
+        "sampling": 32000,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
@@ -554,9 +554,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream2.rockfm.lt/crf128.mp3",
         "icyName": "ROCK FM",
-        "latencyMs": 1335,
-        "verifiedAt": "2026-12-09T11:39:50.114Z",
-        "score": 66133
+        "latencyMs": 1320,
+        "verifiedAt": "2026-12-10T03:18:30.021Z",
+        "score": 69336
       },
       "fallbacks": [
         {
@@ -572,13 +572,13 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream1.rockfm.lt/crf128.mp3",
           "icyName": "ROCK FM",
-          "latencyMs": 2833,
-          "verifiedAt": "2026-12-09T11:39:48.779Z",
-          "score": 65833
+          "latencyMs": 1568,
+          "verifiedAt": "2026-12-10T03:18:28.702Z",
+          "score": 66086
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:50.114Z",
+      "verifiedAt": "2026-12-10T03:18:30.022Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -600,7 +600,7 @@
       "best": {
         "url": "https://stream.goldfm.lt/goldfm.aac",
         "codec": "AAC",
-        "bitrate": 191,
+        "bitrate": 194,
         "sampling": 48000,
         "bitDepth": 0,
         "hls": 0,
@@ -610,9 +610,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.goldfm.lt/goldfm.aac",
         "icyName": "GoldFM",
-        "latencyMs": 2226,
-        "verifiedAt": "2026-12-09T11:39:52.267Z",
-        "score": 82255
+        "latencyMs": 2118,
+        "verifiedAt": "2026-12-10T03:18:32.040Z",
+        "score": 82576
       },
       "fallbacks": [
         {
@@ -627,16 +627,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "GoldFM",
-          "latencyMs": 3102,
-          "verifiedAt": "2026-12-09T11:39:50.041Z",
-          "score": 68380
+          "latencyMs": 2174,
+          "verifiedAt": "2026-12-10T03:18:29.921Z",
+          "score": 68565
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:39:57.767Z",
+      "verifiedAt": "2026-12-10T03:18:37.540Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-gold-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-gold-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://goldfm.lt/wp-content/uploads/2020/12/cropped-1-1-01-1-180x180.png"
     },
@@ -654,23 +654,40 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://netradio.ziniur.lt/ziniur.mp3",
+        "url": "http://netradio.ziniur.lt/ziniur_64.mp3",
         "codec": "MP3",
-        "bitrate": 320,
-        "sampling": 44100,
+        "bitrate": 416,
+        "sampling": 32000,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
         "official": true,
         "source": "official",
         "identityConfidence": 100,
-        "finalUrl": "https://netradio.ziniur.lt/ziniur.mp3",
+        "finalUrl": "http://netradio.ziniur.lt/ziniur_64.mp3",
         "icyName": "This is my server name",
-        "latencyMs": 1681,
-        "verifiedAt": "2026-12-09T11:39:56.422Z",
-        "score": 85264
+        "latencyMs": 5229,
+        "verifiedAt": "2026-12-10T03:18:34.648Z",
+        "score": 94154
       },
       "fallbacks": [
+        {
+          "url": "https://netradio.ziniur.lt/ziniur.mp3",
+          "codec": "MP3",
+          "bitrate": 320,
+          "sampling": 44100,
+          "bitDepth": 0,
+          "hls": 0,
+          "trusted": true,
+          "official": true,
+          "source": "official",
+          "identityConfidence": 100,
+          "finalUrl": "https://netradio.ziniur.lt/ziniur.mp3",
+          "icyName": "This is my server name",
+          "latencyMs": 1667,
+          "verifiedAt": "2026-12-10T03:18:36.316Z",
+          "score": 85267
+        },
         {
           "url": "http://netradio.ziniur.lt:8000/ziniur.mp3",
           "codec": "MP3",
@@ -684,33 +701,16 @@
           "identityConfidence": 100,
           "finalUrl": "http://netradio.ziniur.lt:8000/ziniur.mp3",
           "icyName": "This is my server name",
-          "latencyMs": 2178,
-          "verifiedAt": "2026-12-09T11:39:49.422Z",
-          "score": 83664
-        },
-        {
-          "url": "http://netradio.ziniur.lt/ziniur_64.mp3",
-          "codec": "MP3",
-          "bitrate": 64,
-          "sampling": 32000,
-          "bitDepth": 0,
-          "hls": 0,
-          "trusted": true,
-          "official": true,
-          "source": "official",
-          "identityConfidence": 100,
-          "finalUrl": "http://netradio.ziniur.lt/ziniur_64.mp3",
-          "icyName": "This is my server name",
-          "latencyMs": 5319,
-          "verifiedAt": "2026-12-09T11:39:54.741Z",
-          "score": 58936
+          "latencyMs": 1665,
+          "verifiedAt": "2026-12-10T03:18:29.420Z",
+          "score": 83767
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:39:56.422Z",
+      "verifiedAt": "2026-12-10T03:18:36.316Z",
       "tags": "lietuvos zinios,lithuanian news radio,zinios,zinios is lietuvos,ziniu radijas,ziniu radijas lietuva,ziniu radijas vilnius",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-ziniu-radijas.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-ziniu-radijas.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.ziniuradijas.lt/favicon/mstile-70x70.png"
     },
@@ -740,16 +740,16 @@
         "identityConfidence": 100,
         "finalUrl": "http://212.95.45.82:8000/stream",
         "icyName": "Pukas",
-        "latencyMs": 971,
-        "verifiedAt": "2026-12-09T11:39:49.519Z",
-        "score": 71106
+        "latencyMs": 792,
+        "verifiedAt": "2026-12-10T03:18:30.570Z",
+        "score": 71142
       },
       "fallbacks": [],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:00.519Z",
+      "verifiedAt": "2026-12-10T03:18:41.571Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-pukas.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-pukas.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://pukas.lt/wp-content/uploads/2026/01/Renovacijos-ekspertai.png"
     },
@@ -765,14 +765,29 @@
       "genre": "blues rock,folklore,smooth jazz",
       "homepage": "https://www.pukas.lt/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "http://217.20.120.23:8000/stream",
+        "codec": "MP3",
+        "bitrate": 192,
+        "hls": 0,
+        "source": "radio-browser",
+        "identityConfidence": 92,
+        "stationuuid": "d4666b66-7a7d-414e-bf6e-f1196b1ca6a0",
+        "finalUrl": "http://217.20.120.23:8000/stream",
+        "sampling": 44100,
+        "bitDepth": 0,
+        "icyName": "Music radio",
+        "latencyMs": 1896,
+        "verifiedAt": "2026-12-10T03:18:31.682Z",
+        "score": 68381
+      },
       "fallbacks": [],
-      "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:05.509Z",
+      "candidatesChecked": 4,
+      "verifiedAt": "2026-12-10T03:18:44.950Z",
       "tags": "blues rock,folklore,smooth jazz",
       "language": "lietuviškai",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-pukas-2.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-pukas-2.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://pukas.lt/wp-content/uploads/2026/01/Renovacijos-ekspertai.png"
     },
@@ -791,8 +806,8 @@
       "best": {
         "url": "https://solid55.streamupsolutions.com/proxy/opcubjpd/stream",
         "codec": "MP3",
-        "bitrate": 192,
-        "sampling": 44100,
+        "bitrate": 64,
+        "sampling": 32000,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
@@ -801,16 +816,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://solid55.streamupsolutions.com/proxy/opcubjpd/stream",
         "icyName": "",
-        "latencyMs": 1308,
-        "verifiedAt": "2026-12-09T11:39:56.788Z",
-        "score": 71038
+        "latencyMs": 1320,
+        "verifiedAt": "2026-12-10T03:18:36.944Z",
+        "score": 58236
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:56.788Z",
+      "verifiedAt": "2026-12-10T03:18:36.944Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-kelyje.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-kelyje.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radijaskelyje.lt/wp-content/uploads/2025/06/cropped-logo-favicon-rad-180x180.jpg"
     },
@@ -827,21 +842,21 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "http://radio.m-1.fm/laluna/mp3",
+        "url": "https://radio.m-1.fm/laluna/mp3",
         "codec": "MP3",
-        "bitrate": 320,
-        "sampling": 32000,
+        "bitrate": 288,
+        "sampling": 44100,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
         "official": false,
         "source": "curated",
         "identityConfidence": 100,
-        "finalUrl": "http://radio.m-1.fm/laluna/mp3",
+        "finalUrl": "https://radio.m-1.fm/laluna/mp3",
         "icyName": "Laluna",
-        "latencyMs": 1493,
-        "verifiedAt": "2026-12-09T11:39:53.100Z",
-        "score": 83801
+        "latencyMs": 875,
+        "verifiedAt": "2026-12-10T03:18:31.448Z",
+        "score": 80725
       },
       "fallbacks": [
         {
@@ -850,17 +865,17 @@
           "identityConfidence": 100,
           "finalUrl": "http://radio.m-1.fm/laluna/high",
           "codec": "AAC",
-          "bitrate": 194,
+          "bitrate": 187,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Laluna",
-          "latencyMs": 815,
-          "verifiedAt": "2026-12-09T11:39:53.915Z",
-          "score": 80037
+          "latencyMs": 821,
+          "verifiedAt": "2026-12-10T03:18:33.336Z",
+          "score": 79336
         },
         {
-          "url": "https://radio.m-1.fm/laluna/mp3",
+          "url": "http://radio.m-1.fm/laluna/mp3",
           "codec": "MP3",
           "bitrate": 160,
           "sampling": 44100,
@@ -870,11 +885,11 @@
           "official": false,
           "source": "curated",
           "identityConfidence": 100,
-          "finalUrl": "https://radio.m-1.fm/laluna/mp3",
+          "finalUrl": "http://radio.m-1.fm/laluna/mp3",
           "icyName": "Laluna",
-          "latencyMs": 814,
-          "verifiedAt": "2026-12-09T11:39:51.423Z",
-          "score": 67937
+          "latencyMs": 878,
+          "verifiedAt": "2026-12-10T03:18:32.516Z",
+          "score": 67924
         },
         {
           "url": "http://radio.m-1.fm/laluna/mp3",
@@ -887,16 +902,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Laluna",
-          "latencyMs": 855,
-          "verifiedAt": "2026-12-09T11:39:54.770Z",
-          "score": 66629
+          "latencyMs": 783,
+          "verifiedAt": "2026-12-10T03:18:34.119Z",
+          "score": 66643
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:39:54.770Z",
+      "verifiedAt": "2026-12-10T03:18:34.119Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-laluna.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-laluna.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://m1play.15min.lt/favicon.ico?favicon.2luq-k68u0s5v.ico?dpl=e0d104ce736b51d15e33ec7b7f0bd004d6a22a45"
     },
@@ -926,16 +941,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.ehr.lt:8443/ehr",
         "icyName": "European Hit Radio",
-        "latencyMs": 2396,
-        "verifiedAt": "2026-12-09T11:39:55.380Z",
-        "score": 72321
+        "latencyMs": 2607,
+        "verifiedAt": "2026-12-10T03:18:33.381Z",
+        "score": 72279
       },
       "fallbacks": [],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:06.380Z",
+      "verifiedAt": "2026-12-10T03:18:44.381Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-ehr.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-ehr.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://europeanhitradio.lt/icons/apple-touch-icon.png"
     },
@@ -953,7 +968,7 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://n02-us1.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABolqjg5cAVtnTzMoiuRD2yw",
+        "url": "https://n01-us1.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABol3-2UQAuk3EALYxHgS8MA",
         "codec": "MP3",
         "bitrate": 192,
         "sampling": 44100,
@@ -963,18 +978,18 @@
         "official": false,
         "source": "curated",
         "identityConfidence": 100,
-        "finalUrl": "https://n02-us1.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABolqjg5cAVtnTzMoiuRD2yw",
+        "finalUrl": "https://n01-us1.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABol3-2UQAuk3EALYxHgS8MA",
         "icyName": "RADIO3",
-        "latencyMs": 72,
-        "verifiedAt": "2026-12-09T11:39:55.262Z",
-        "score": 71286
+        "latencyMs": 78,
+        "verifiedAt": "2026-12-10T03:18:32.632Z",
+        "score": 71284
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:55.262Z",
+      "verifiedAt": "2026-12-10T03:18:32.632Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-extra-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-extra-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radio3.tv3.lt/apple-icon-180x180.png"
     },
@@ -989,15 +1004,31 @@
       "genre": "electronic",
       "homepage": "https://radiovilnius.live/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "https://transliacija.audiomastering.lt/radiovilnius-mp3",
+        "codec": "MP3",
+        "bitrate": 192,
+        "hls": 0,
+        "source": "radio-browser",
+        "identityConfidence": 100,
+        "stationuuid": "f8013022-16e4-49b1-b9e4-c1563dcbd91d",
+        "finalUrl": "https://transliacija.audiomastering.lt/radiovilnius-mp3",
+        "sampling": 44100,
+        "bitDepth": 0,
+        "icyName": "Radio Vilnius",
+        "latencyMs": 2353,
+        "verifiedAt": "2026-12-10T03:18:34.658Z",
+        "score": 68529
+      },
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:39:58.930Z",
+      "verifiedAt": "2026-12-10T03:18:34.658Z",
       "tags": "electronic",
       "language": "english",
-      "logoUrl": "",
-      "logoSource": ""
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-radio-vilnius.png?v=2026-12-10T03%3A19%3A29.012Z",
+      "logoSource": "provider-cache",
+      "originalLogoUrl": "https://radiovilnius.live/wp-content/uploads/2021/05/cropped-cropped-radio-vilnius-logo-large-180x180.png"
     },
     {
       "id": "lt-start-fm",
@@ -1024,9 +1055,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://eteris.startfm.lt/startfm.mp3",
         "icyName": "StartFM",
-        "latencyMs": 1216,
-        "verifiedAt": "2026-12-09T11:39:58.074Z",
-        "score": 85357
+        "latencyMs": 917,
+        "verifiedAt": "2026-12-10T03:18:35.195Z",
+        "score": 85417
       },
       "fallbacks": [
         {
@@ -1042,16 +1073,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://eteris.startfm.lt/startfm.mp3",
           "icyName": "StartFM",
-          "latencyMs": 1735,
-          "verifiedAt": "2026-12-09T11:39:56.858Z",
-          "score": 85253
+          "latencyMs": 1326,
+          "verifiedAt": "2026-12-10T03:18:34.279Z",
+          "score": 85335
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:39:58.075Z",
+      "verifiedAt": "2026-12-10T03:18:35.195Z",
       "tags": "eastern-europe,lithuania,lt",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-start-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-start-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://ui-avatars.com/api/?name=Start+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
     },
@@ -1081,16 +1112,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://radio.topfm.lt/listen/topfm/topfm-320",
         "icyName": "TOPFM",
-        "latencyMs": 2207,
-        "verifiedAt": "2026-12-09T11:39:58.258Z",
-        "score": 85159
+        "latencyMs": 1693,
+        "verifiedAt": "2026-12-10T03:18:37.014Z",
+        "score": 85261
       },
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:39:58.258Z",
+      "verifiedAt": "2026-12-10T03:18:37.014Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-top-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-top-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://topfm.lt/img/tamsus.png"
     },
@@ -1119,16 +1150,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://netradio.ziniur.lt/easyfm.mp3",
         "icyName": "Easy FM",
-        "latencyMs": 2004,
-        "verifiedAt": "2026-12-09T11:39:58.780Z",
-        "score": 77299
+        "latencyMs": 1897,
+        "verifiedAt": "2026-12-10T03:18:36.885Z",
+        "score": 77321
       },
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:39:58.780Z",
+      "verifiedAt": "2026-12-10T03:18:36.885Z",
       "tags": "classic rock,jazz,lounge,smooth jazz",
       "language": "english,lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-easy-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-easy-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://easyfm.lt/apple-touch-icon.png"
     },
@@ -1147,7 +1178,7 @@
       "best": {
         "url": "http://stream.goldfm.lt/gerasfm.aac",
         "codec": "AAC",
-        "bitrate": 195,
+        "bitrate": 192,
         "sampling": 48000,
         "bitDepth": 0,
         "hls": 0,
@@ -1157,16 +1188,16 @@
         "identityConfidence": 100,
         "finalUrl": "http://stream.goldfm.lt/gerasfm.aac",
         "icyName": "GerasFM",
-        "latencyMs": 2003,
-        "verifiedAt": "2026-12-09T11:39:59.201Z",
-        "score": 81199
+        "latencyMs": 1999,
+        "verifiedAt": "2026-12-10T03:18:37.488Z",
+        "score": 80900
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:04.702Z",
+      "verifiedAt": "2026-12-10T03:18:42.988Z",
       "tags": "",
       "language": "lithuanian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-geras-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-geras-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.gerasfm.lt/wp-content/uploads/2018/07/cropped-gerasfm-192x192.png"
     },
@@ -1185,7 +1216,7 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:40:03.342Z",
+      "verifiedAt": "2026-12-10T03:18:42.363Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -1207,7 +1238,7 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 0,
-      "verifiedAt": "2026-12-09T11:39:58.972Z",
+      "verifiedAt": "2026-12-10T03:18:38.073Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -1229,10 +1260,10 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:40:04.635Z",
+      "verifiedAt": "2026-12-10T03:18:43.188Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-taurages-radijas.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/lt-taurages-radijas.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.tauragesradijas.lt/images/72x72.png"
     },
@@ -1249,17 +1280,17 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://streamcdng12-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b192000.m3u8",
+        "url": "https://streamcdne1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b192000.m3u8",
         "codec": "AAC",
         "bitrate": 192,
         "hls": 1,
         "source": "radio-browser",
         "identityConfidence": 92,
         "stationuuid": "b16ad874-7085-47b9-841c-a2fc551c1d65",
-        "finalUrl": "https://streamcdng12-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b192000.m3u8",
-        "latencyMs": 1235,
-        "verifiedAt": "2026-12-09T11:40:00.068Z",
-        "score": 77913
+        "finalUrl": "https://streamcdne1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/chunklist_b192000.m3u8",
+        "latencyMs": 417,
+        "verifiedAt": "2026-12-10T03:18:38.029Z",
+        "score": 78077
       },
       "fallbacks": [
         {
@@ -1275,9 +1306,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://streamingv2.shoutcast.com/rtl-1025",
           "icyName": "RTL 102.5",
-          "latencyMs": 2147,
-          "verifiedAt": "2026-12-09T11:40:02.423Z",
-          "score": 77271
+          "latencyMs": 1655,
+          "verifiedAt": "2026-12-10T03:18:39.863Z",
+          "score": 77369
         },
         {
           "url": "https://streamingv2.shoutcast.com/rtl-1025",
@@ -1290,16 +1321,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "RTL 102.5",
-          "latencyMs": 1630,
-          "verifiedAt": "2026-12-09T11:40:04.139Z",
-          "score": 76074
+          "latencyMs": 1604,
+          "verifiedAt": "2026-12-10T03:18:41.521Z",
+          "score": 76079
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:04.201Z",
+      "verifiedAt": "2026-12-10T03:18:41.525Z",
       "tags": "pop dance",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rtl-1025.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rtl-1025.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.rtl.it/favicon.ico"
     },
@@ -1328,16 +1359,16 @@
         "source": "official",
         "identityConfidence": 100,
         "finalUrl": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
-        "latencyMs": 793,
-        "verifiedAt": "2026-12-09T11:39:59.973Z",
-        "score": 72741
+        "latencyMs": 114,
+        "verifiedAt": "2026-12-10T03:18:37.971Z",
+        "score": 72877
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:00.234Z",
+      "verifiedAt": "2026-12-10T03:18:38.078Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-italia.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-italia.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radioitalia.it/images/logo-radioitalia-200.png"
     },
@@ -1367,9 +1398,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://icstream.rds.radio/rds",
         "icyName": "RDS_L2",
-        "latencyMs": 1800,
-        "verifiedAt": "2026-12-09T11:40:00.947Z",
-        "score": 77340
+        "latencyMs": 1432,
+        "verifiedAt": "2026-12-10T03:18:39.274Z",
+        "score": 77414
       },
       "fallbacks": [
         {
@@ -1383,9 +1414,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "RDS",
-          "latencyMs": 5234,
-          "verifiedAt": "2026-12-09T11:40:11.681Z",
-          "score": 66153
+          "latencyMs": 4670,
+          "verifiedAt": "2026-12-10T03:18:49.445Z",
+          "score": 66266
         },
         {
           "url": "https://stream.rds.radio/audio/rds.stream_aac/chunklist.m3u8",
@@ -1396,16 +1427,16 @@
           "identityConfidence": 92,
           "stationuuid": "babc9612-cab4-4bfd-a455-14a612f7c8d6",
           "finalUrl": "https://stream.rds.radio/audio/rds.stream_aac/chunklist.m3u8",
-          "latencyMs": 595,
-          "verifiedAt": "2026-12-09T11:40:12.276Z",
-          "score": 23841
+          "latencyMs": 475,
+          "verifiedAt": "2026-12-10T03:18:49.920Z",
+          "score": 23865
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:12.276Z",
+      "verifiedAt": "2026-12-10T03:18:49.920Z",
       "tags": "jazz",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rds.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rds.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://media.rds.it/web/web-site/footer/logo-square.png"
     },
@@ -1431,23 +1462,23 @@
         "identityConfidence": 92,
         "stationuuid": "e7a4fe38-d564-452c-b6a5-bf446cab1026",
         "finalUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
-        "latencyMs": 1352,
-        "verifiedAt": "2026-12-09T11:40:00.886Z",
-        "score": 70890
+        "latencyMs": 418,
+        "verifiedAt": "2026-12-10T03:18:38.865Z",
+        "score": 71076
       },
       "fallbacks": [
         {
-          "url": "https://streamcdnp1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
+          "url": "https://streamcdne1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
           "codec": "",
           "bitrate": 0,
           "hls": 1,
           "source": "radio-browser",
           "identityConfidence": 92,
           "stationuuid": "05651513-e7a1-4ddc-a50d-4cfc6e06d311",
-          "finalUrl": "https://streamcdnp1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
-          "latencyMs": 318,
-          "verifiedAt": "2026-12-09T11:40:02.677Z",
-          "score": 23896
+          "finalUrl": "https://streamcdne1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
+          "latencyMs": 215,
+          "verifiedAt": "2026-12-10T03:18:40.393Z",
+          "score": 23917
         },
         {
           "url": "http://streamcdnb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
@@ -1458,16 +1489,16 @@
           "identityConfidence": 92,
           "stationuuid": "63028c50-508d-4759-863c-f8732e3a0418",
           "finalUrl": "http://streamcdnb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
-          "latencyMs": 476,
-          "verifiedAt": "2026-12-09T11:40:02.359Z",
-          "score": 23865
+          "latencyMs": 455,
+          "verifiedAt": "2026-12-10T03:18:40.178Z",
+          "score": 23869
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:02.677Z",
+      "verifiedAt": "2026-12-10T03:18:40.393Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-deejay.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-deejay.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.deejay.it/wp-content/themes/network-deejay/favicon.ico"
     },
@@ -1487,7 +1518,7 @@
       "best": {
         "url": "https://icy.unitedradio.it/Radio105.aac",
         "codec": "AAC",
-        "bitrate": 96,
+        "bitrate": 94,
         "sampling": 24000,
         "bitDepth": 0,
         "hls": 0,
@@ -1497,9 +1528,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://icy.unitedradio.it/Radio105.aac",
         "icyName": "FM_105_aac_segrate",
-        "latencyMs": 2292,
-        "verifiedAt": "2026-12-09T11:40:04.825Z",
-        "score": 71242
+        "latencyMs": 2150,
+        "verifiedAt": "2026-12-10T03:18:42.591Z",
+        "score": 71070
       },
       "fallbacks": [
         {
@@ -1515,9 +1546,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://icecast.unitedradio.it/Radio105.mp3",
           "icyName": "FM_105_mp3_segrate",
-          "latencyMs": 1578,
-          "verifiedAt": "2026-12-09T11:40:06.404Z",
-          "score": 64584
+          "latencyMs": 1753,
+          "verifiedAt": "2026-12-10T03:18:44.344Z",
+          "score": 64549
         },
         {
           "url": "https://icecast.unitedradio.it/Radio105.mp3",
@@ -1531,16 +1562,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "FM_105_mp3_segrate",
-          "latencyMs": 1938,
-          "verifiedAt": "2026-12-09T11:40:02.533Z",
-          "score": 61972
+          "latencyMs": 2062,
+          "verifiedAt": "2026-12-10T03:18:40.441Z",
+          "score": 61948
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:06.404Z",
+      "verifiedAt": "2026-12-10T03:18:44.344Z",
       "tags": "",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-105.avif?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-105.avif?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cuMTA1Lm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wMy9sb2dvX2NvbG9yZWQucG5n/-/0/0?r=7a2735470f07c50e2cbe26fd2470a4e8"
     },
@@ -1570,9 +1601,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://icecast.unitedradio.it/Virgin.mp3",
         "icyName": "FM_VRG_mp3_segrate",
-        "latencyMs": 1783,
-        "verifiedAt": "2026-12-09T11:40:04.716Z",
-        "score": 64543
+        "latencyMs": 1684,
+        "verifiedAt": "2026-12-10T03:18:44.479Z",
+        "score": 64563
       },
       "fallbacks": [
         {
@@ -1587,16 +1618,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "FM_VRG_mp3_segrate",
-          "latencyMs": 2148,
-          "verifiedAt": "2026-12-09T11:40:02.934Z",
-          "score": 61930
+          "latencyMs": 2042,
+          "verifiedAt": "2026-12-10T03:18:42.794Z",
+          "score": 61952
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:04.717Z",
+      "verifiedAt": "2026-12-10T03:18:44.479Z",
       "tags": "alternative rock,classic rock,indie rock,pop rock,punk rock,rock,soft rock",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-virgin-radio.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-virgin-radio.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.virginradio.it/wp-content/themes/virgin-radio-theme/public/images/VRG-symbol-footer.066739.png"
     },
@@ -1625,9 +1656,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://kisskiss.fluidstream.eu/KissKiss.mp3",
         "icyName": "Radio Kiss Kiss",
-        "latencyMs": 669,
-        "verifiedAt": "2026-12-09T11:40:07.866Z",
-        "score": 64766
+        "latencyMs": 1278,
+        "verifiedAt": "2026-12-10T03:18:45.809Z",
+        "score": 64644
       },
       "fallbacks": [
         {
@@ -1641,9 +1672,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Kiss Kiss",
-          "latencyMs": 1559,
-          "verifiedAt": "2026-12-09T11:40:09.425Z",
-          "score": 63288
+          "latencyMs": 983,
+          "verifiedAt": "2026-12-10T03:18:46.792Z",
+          "score": 63403
         },
         {
           "url": "https://kisskiss.fluidstream.eu/KissKiss.mp3",
@@ -1657,9 +1688,9 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "Radio Kiss Kiss",
-          "latencyMs": 1641,
-          "verifiedAt": "2026-12-09T11:40:07.197Z",
-          "score": 62272
+          "latencyMs": 847,
+          "verifiedAt": "2026-12-10T03:18:44.531Z",
+          "score": 62431
         },
         {
           "url": "https://kisskiss.fluidstream.eu/KissKiss.mp3",
@@ -1673,16 +1704,16 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "Radio Kiss Kiss",
-          "latencyMs": 2031,
-          "verifiedAt": "2026-12-09T11:40:05.118Z",
-          "score": 62194
+          "latencyMs": 1523,
+          "verifiedAt": "2026-12-10T03:18:43.346Z",
+          "score": 62295
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:09.425Z",
+      "verifiedAt": "2026-12-10T03:18:46.792Z",
       "tags": "adult contemporary,pop",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-kiss-kiss.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-kiss-kiss.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png"
     },
@@ -1710,17 +1741,17 @@
         "finalUrl": "http://edge.radiomontecarlo.net/RMC.mp3",
         "sampling": 48000,
         "bitDepth": 0,
-        "icyName": "FM_RMC_mp3_radiomediaset",
-        "latencyMs": 1631,
-        "verifiedAt": "2026-12-09T11:40:05.942Z",
-        "score": 62034
+        "icyName": "FM_RMC_mp3_segrate",
+        "latencyMs": 1587,
+        "verifiedAt": "2026-12-10T03:18:43.953Z",
+        "score": 62043
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:05.942Z",
+      "verifiedAt": "2026-12-10T03:18:43.953Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-monte-carlo.avif?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-monte-carlo.avif?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/0/0?r=073a79d0fa661589553336655a8ac844"
     },
@@ -1749,9 +1780,9 @@
         "sampling": 44100,
         "bitDepth": 0,
         "icyName": "Radio1 Estero",
-        "latencyMs": 181,
-        "verifiedAt": "2026-12-09T11:40:06.074Z",
-        "score": 75124
+        "latencyMs": 147,
+        "verifiedAt": "2026-12-10T03:18:43.581Z",
+        "score": 75131
       },
       "fallbacks": [
         {
@@ -1766,9 +1797,9 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio1",
-          "latencyMs": 333,
-          "verifiedAt": "2026-12-09T11:40:06.407Z",
-          "score": 75093
+          "latencyMs": 369,
+          "verifiedAt": "2026-12-10T03:18:43.950Z",
+          "score": 75086
         },
         {
           "url": "http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S18493106/rCMKqdMFKPBB/icecast",
@@ -1782,16 +1813,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio1",
-          "latencyMs": 1348,
-          "verifiedAt": "2026-12-09T11:40:05.893Z",
-          "score": 74890
+          "latencyMs": 790,
+          "verifiedAt": "2026-12-10T03:18:43.434Z",
+          "score": 75002
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:06.407Z",
+      "verifiedAt": "2026-12-10T03:18:43.950Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-1.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-1.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.raiplaysound.it/assets/img/icons/apple/apple-touch-icon.png"
     },
@@ -1821,9 +1852,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast",
         "icyName": "Radio2",
-        "latencyMs": 1200,
-        "verifiedAt": "2026-12-09T11:40:06.190Z",
-        "score": 77460
+        "latencyMs": 654,
+        "verifiedAt": "2026-12-10T03:18:43.968Z",
+        "score": 77569
       },
       "fallbacks": [
         {
@@ -1837,9 +1868,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio2",
-          "latencyMs": 1038,
-          "verifiedAt": "2026-12-09T11:40:07.707Z",
-          "score": 76012
+          "latencyMs": 909,
+          "verifiedAt": "2026-12-10T03:18:45.005Z",
+          "score": 76038
         },
         {
           "url": "http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast",
@@ -1853,16 +1884,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio2",
-          "latencyMs": 479,
-          "verifiedAt": "2026-12-09T11:40:06.669Z",
-          "score": 75064
+          "latencyMs": 127,
+          "verifiedAt": "2026-12-10T03:18:44.095Z",
+          "score": 75135
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:07.708Z",
+      "verifiedAt": "2026-12-10T03:18:45.005Z",
       "tags": "news,talk,variety",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-2.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-2.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://i.imgur.com/gWbnr2R.jpg"
     },
@@ -1892,9 +1923,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S56630579/yEbkcBtIoSwd/icecast",
         "icyName": "Radio3",
-        "latencyMs": 1441,
-        "verifiedAt": "2026-12-09T11:40:06.449Z",
-        "score": 83812
+        "latencyMs": 641,
+        "verifiedAt": "2026-12-10T03:18:44.152Z",
+        "score": 83972
       },
       "fallbacks": [
         {
@@ -1909,16 +1940,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio3",
-          "latencyMs": 329,
-          "verifiedAt": "2026-12-09T11:40:06.778Z",
-          "score": 81494
+          "latencyMs": 117,
+          "verifiedAt": "2026-12-10T03:18:44.269Z",
+          "score": 81537
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:06.778Z",
+      "verifiedAt": "2026-12-10T03:18:44.269Z",
       "tags": "classical,culture,public radio,rai",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-3.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-rai-radio-3.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.raicom.rai.it/wp-content/uploads/2021/12/RADIO3-1024x1024.jpg"
     },
@@ -1944,9 +1975,9 @@
         "identityConfidence": 92,
         "stationuuid": "484e2020-8858-4509-aa1a-cc156f0c4d2f",
         "finalUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8",
-        "latencyMs": 798,
-        "verifiedAt": "2026-12-09T11:40:06.231Z",
-        "score": 71000
+        "latencyMs": 368,
+        "verifiedAt": "2026-12-10T03:18:44.643Z",
+        "score": 71086
       },
       "fallbacks": [
         {
@@ -1961,16 +1992,16 @@
           "source": "curated",
           "identityConfidence": 100,
           "finalUrl": "https://streamcdnb3-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8",
-          "latencyMs": 491,
-          "verifiedAt": "2026-12-09T11:40:06.722Z",
-          "score": 61402
+          "latencyMs": 711,
+          "verifiedAt": "2026-12-10T03:18:45.355Z",
+          "score": 61358
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:07.031Z",
+      "verifiedAt": "2026-12-10T03:18:45.662Z",
       "tags": "commercial,dance,italian",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-m2o.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-m2o.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://cdn.gelestatic.it/m2o/sites/2/2022/01/cropped-M2O-LOGO-JPG-180x180.jpg"
     },
@@ -1999,16 +2030,16 @@
         "source": "curated",
         "identityConfidence": 100,
         "finalUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8",
-        "latencyMs": 340,
-        "verifiedAt": "2026-12-09T11:40:06.653Z",
-        "score": 73632
+        "latencyMs": 278,
+        "verifiedAt": "2026-12-10T03:18:45.393Z",
+        "score": 73644
       },
       "fallbacks": [],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:07.140Z",
+      "verifiedAt": "2026-12-10T03:18:45.965Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-capital.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-capital.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.capital.it/wp-content/themes/network-capital/favicon.ico"
     },
@@ -2025,40 +2056,23 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "http://shoutcast.radio24.it:8000/;",
-        "codec": "AAC",
-        "bitrate": 45,
-        "sampling": 32000,
+        "url": "http://shoutcast2.radio24.it:8000/;stream/1",
+        "codec": "MP3",
+        "bitrate": 64,
+        "sampling": 22050,
         "bitDepth": 0,
         "hls": 0,
         "trusted": true,
         "official": false,
         "source": "curated",
         "identityConfidence": 100,
-        "finalUrl": "http://shoutcast.radio24.it:8000/;",
+        "finalUrl": "http://shoutcast2.radio24.it:8000/;stream/1",
         "icyName": "radio24",
-        "latencyMs": 1498,
-        "verifiedAt": "2026-12-09T11:40:10.301Z",
-        "score": 66300
+        "latencyMs": 974,
+        "verifiedAt": "2026-12-10T03:18:57.390Z",
+        "score": 58305
       },
       "fallbacks": [
-        {
-          "url": "http://shoutcast2.radio24.it:8000/;stream/1",
-          "codec": "MP3",
-          "bitrate": 64,
-          "sampling": 22050,
-          "bitDepth": 0,
-          "hls": 0,
-          "trusted": true,
-          "official": false,
-          "source": "curated",
-          "identityConfidence": 100,
-          "finalUrl": "http://shoutcast2.radio24.it:8000/;stream/1",
-          "icyName": "radio24",
-          "latencyMs": 818,
-          "verifiedAt": "2026-12-09T11:40:11.119Z",
-          "score": 58336
-        },
         {
           "url": "http://shoutcast2.radio24.it:8000/;",
           "source": "iprd",
@@ -2070,32 +2084,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "radio24",
-          "latencyMs": 1044,
-          "verifiedAt": "2026-12-09T11:40:13.316Z",
-          "score": 56991
-        },
-        {
-          "url": "http://shoutcast2.radio24.it:8000/stream.nsv",
-          "codec": "MP3",
-          "bitrate": 64,
-          "hls": 0,
-          "source": "radio-browser",
-          "identityConfidence": 100,
-          "stationuuid": "f1e5d71d-3443-4c1d-865a-ade22dbca50c",
-          "finalUrl": "http://shoutcast2.radio24.it:8000/stream.nsv",
-          "sampling": 22050,
-          "bitDepth": 0,
-          "icyName": "radio24",
-          "latencyMs": 1404,
-          "verifiedAt": "2026-12-09T11:40:07.711Z",
-          "score": 55919
+          "latencyMs": 965,
+          "verifiedAt": "2026-12-10T03:18:59.353Z",
+          "score": 57007
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:13.316Z",
+      "verifiedAt": "2026-12-10T03:18:59.353Z",
       "tags": "it,italy,western-europe",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-24.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-24.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://ui-avatars.com/api/?name=Radio+24&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true"
     },
@@ -2112,17 +2110,17 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://streamcdnp1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b192000.m3u8",
+        "url": "https://streamcdne1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b192000.m3u8",
         "codec": "AAC",
         "bitrate": 192,
         "hls": 1,
         "source": "radio-browser",
         "identityConfidence": 92,
         "stationuuid": "b25710a3-fb1b-4aa7-ba81-142ee6f5bea9",
-        "finalUrl": "https://streamcdnp1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b192000.m3u8",
-        "latencyMs": 1158,
-        "verifiedAt": "2026-12-09T11:40:07.935Z",
-        "score": 77928
+        "finalUrl": "https://streamcdne1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist_b192000.m3u8",
+        "latencyMs": 340,
+        "verifiedAt": "2026-12-10T03:18:45.015Z",
+        "score": 78092
       },
       "fallbacks": [
         {
@@ -2138,9 +2136,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://streamingv2.shoutcast.com/radiofreccia",
           "icyName": "RadioFreccia",
-          "latencyMs": 2685,
-          "verifiedAt": "2026-12-09T11:40:10.621Z",
-          "score": 77163
+          "latencyMs": 1986,
+          "verifiedAt": "2026-12-10T03:18:47.001Z",
+          "score": 77303
         },
         {
           "url": "https://streamingv2.shoutcast.com/radiofreccia",
@@ -2153,16 +2151,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "RadioFreccia",
-          "latencyMs": 1157,
-          "verifiedAt": "2026-12-09T11:40:11.778Z",
-          "score": 76169
+          "latencyMs": 1241,
+          "verifiedAt": "2026-12-10T03:18:48.242Z",
+          "score": 76152
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:11.903Z",
+      "verifiedAt": "2026-12-10T03:18:48.255Z",
       "tags": "classic rock,oldies,rock",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-freccia.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-freccia.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png"
     },
@@ -2191,9 +2189,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://icy.unitedradio.it/Subasio.mp3",
         "icyName": "RADIO SUBASIO",
-        "latencyMs": 1423,
-        "verifiedAt": "2026-12-09T11:40:08.121Z",
-        "score": 64615
+        "latencyMs": 1598,
+        "verifiedAt": "2026-12-10T03:18:46.628Z",
+        "score": 64580
       },
       "fallbacks": [
         {
@@ -2207,9 +2205,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "",
-          "latencyMs": 1668,
-          "verifiedAt": "2026-12-09T11:40:12.356Z",
-          "score": 63086
+          "latencyMs": 1481,
+          "verifiedAt": "2026-12-10T03:18:49.913Z",
+          "score": 63124
         },
         {
           "url": "http://icy.unitedradio.it/Subasio.mp3",
@@ -2223,16 +2221,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "RADIO SUBASIO",
-          "latencyMs": 2122,
-          "verifiedAt": "2026-12-09T11:40:10.243Z",
-          "score": 62176
+          "latencyMs": 1491,
+          "verifiedAt": "2026-12-10T03:18:48.118Z",
+          "score": 62302
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:12.356Z",
+      "verifiedAt": "2026-12-10T03:18:49.913Z",
       "tags": "assisi,italy,mediaset",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-subasio.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-subasio.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiosubasio.it/wp-content/uploads/2020/07/placehoder-news.jpg"
     },
@@ -2261,9 +2259,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream6.xdevel.com/audio4s975355-395/stream/icecast.audio",
         "icyName": "Radio Bruno Network",
-        "latencyMs": 1116,
-        "verifiedAt": "2026-12-09T11:40:11.946Z",
-        "score": 71477
+        "latencyMs": 827,
+        "verifiedAt": "2026-12-10T03:18:48.820Z",
+        "score": 71535
       },
       "fallbacks": [
         {
@@ -2277,25 +2275,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Bruno Network",
-          "latencyMs": 1049,
-          "verifiedAt": "2026-12-09T11:40:12.994Z",
-          "score": 70010
-        },
-        {
-          "url": "https://stream3.xdevel.com/audio4s975355-393/stream/icecast.audio",
-          "codec": "AAC",
-          "bitrate": 97,
-          "hls": 0,
-          "source": "radio-browser",
-          "identityConfidence": 92,
-          "stationuuid": "c7f2c02b-a024-4b21-b307-a2fcc4ed3fbb",
-          "finalUrl": "https://stream3.xdevel.com/audio4s975355-393/stream/icecast.audio",
-          "sampling": 22050,
-          "bitDepth": 0,
-          "icyName": "Radio Bruno Network",
-          "latencyMs": 1855,
-          "verifiedAt": "2026-12-09T11:40:08.648Z",
-          "score": 68889
+          "latencyMs": 1175,
+          "verifiedAt": "2026-12-10T03:18:49.995Z",
+          "score": 69985
         },
         {
           "url": "https://stream3.xdevel.com/audio4s975355-393/stream/icecast.audio",
@@ -2309,16 +2291,32 @@
           "sampling": 22050,
           "bitDepth": 0,
           "icyName": "Radio Bruno Network",
-          "latencyMs": 2181,
-          "verifiedAt": "2026-12-09T11:40:10.829Z",
-          "score": 68724
+          "latencyMs": 1174,
+          "verifiedAt": "2026-12-10T03:18:47.993Z",
+          "score": 68925
+        },
+        {
+          "url": "https://stream3.xdevel.com/audio4s975355-393/stream/icecast.audio",
+          "codec": "AAC",
+          "bitrate": 96,
+          "hls": 0,
+          "source": "radio-browser",
+          "identityConfidence": 92,
+          "stationuuid": "c7f2c02b-a024-4b21-b307-a2fcc4ed3fbb",
+          "finalUrl": "https://stream3.xdevel.com/audio4s975355-393/stream/icecast.audio",
+          "sampling": 22050,
+          "bitDepth": 0,
+          "icyName": "Radio Bruno Network",
+          "latencyMs": 1758,
+          "verifiedAt": "2026-12-10T03:18:46.818Z",
+          "score": 68808
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:12.994Z",
+      "verifiedAt": "2026-12-10T03:18:49.995Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-bruno.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-bruno.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiobruno.it/wp-content/uploads/2023/10/cropped-logo-radiobruno-favicon-512-512-180x180.png"
     },
@@ -2337,7 +2335,7 @@
       "best": {
         "url": "https://stream6.xdevel.com/audio0s975885-1010/stream/icecast.audio",
         "codec": "AAC",
-        "bitrate": 96,
+        "bitrate": 95,
         "sampling": 22050,
         "bitDepth": 0,
         "hls": 0,
@@ -2347,9 +2345,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream6.xdevel.com/audio0s975885-1010/stream/icecast.audio",
         "icyName": "Radionorba",
-        "latencyMs": 1389,
-        "verifiedAt": "2026-12-09T11:40:11.102Z",
-        "score": 71422
+        "latencyMs": 1016,
+        "verifiedAt": "2026-12-10T03:18:48.780Z",
+        "score": 71397
       },
       "fallbacks": [
         {
@@ -2358,19 +2356,19 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream2.xdevel.com/audio0s975885-1007/stream/icecast.audio",
           "codec": "AAC",
-          "bitrate": 96,
+          "bitrate": 95,
           "sampling": 22050,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radionorba",
-          "latencyMs": 1079,
-          "verifiedAt": "2026-12-09T11:40:12.181Z",
-          "score": 70184
+          "latencyMs": 1041,
+          "verifiedAt": "2026-12-10T03:18:49.821Z",
+          "score": 70092
         },
         {
           "url": "https://ad2.xdevel.com/radionorba",
           "codec": "AAC",
-          "bitrate": 97,
+          "bitrate": 94,
           "hls": 0,
           "source": "radio-browser",
           "identityConfidence": 100,
@@ -2379,16 +2377,16 @@
           "sampling": 22050,
           "bitDepth": 0,
           "icyName": "Radionorba",
-          "latencyMs": 2540,
-          "verifiedAt": "2026-12-09T11:40:09.713Z",
-          "score": 68992
+          "latencyMs": 2464,
+          "verifiedAt": "2026-12-10T03:18:47.763Z",
+          "score": 68707
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:12.181Z",
+      "verifiedAt": "2026-12-10T03:18:49.821Z",
       "tags": "",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-norba.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-norba.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radionorba.it/wp-content/uploads/2021/05/cropped-logo-radionorba-180x180.png"
     },
@@ -2417,9 +2415,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://ice10.fluidstream.net/anni60.mp3",
         "icyName": "Radio Italia Anni 60",
-        "latencyMs": 1508,
-        "verifiedAt": "2026-12-09T11:40:11.961Z",
-        "score": 64598
+        "latencyMs": 1099,
+        "verifiedAt": "2026-12-10T03:18:48.845Z",
+        "score": 64680
       },
       "fallbacks": [
         {
@@ -2435,9 +2433,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://str01.fluidstream.net/anni60.mp3",
           "icyName": "Radio Italia Anni 60",
-          "latencyMs": 1689,
-          "verifiedAt": "2026-12-09T11:40:13.650Z",
-          "score": 64562
+          "latencyMs": 1297,
+          "verifiedAt": "2026-12-10T03:18:50.141Z",
+          "score": 64641
         },
         {
           "url": "https://icy.unitedradio.it/um014.mp3",
@@ -2450,29 +2448,29 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "-UM014-ITALIA60",
-          "latencyMs": 3266,
-          "verifiedAt": "2026-12-09T11:40:16.917Z",
-          "score": 62767
+          "latencyMs": 1482,
+          "verifiedAt": "2026-12-10T03:18:51.624Z",
+          "score": 63124
         },
         {
-          "url": "https://str01.fluidstream.net/anni60.mp3?FLID=1&listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue&aw_0_req.gdpr=true",
+          "url": "https://str01.fluidstream.net/anni60.mp3",
           "codec": "MP3",
           "bitrate": 128,
           "hls": 0,
           "source": "radio-browser",
           "identityConfidence": 100,
-          "stationuuid": "8d1b7bfb-7434-4bd8-bb72-c904afc6e73b",
-          "finalUrl": "https://str01.fluidstream.net/anni60.mp3?FLID=1&listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue&aw_0_req.gdpr=true",
+          "stationuuid": "6cde51f1-c733-4170-99d6-483fa4c63f1d",
+          "finalUrl": "https://str01.fluidstream.net/anni60.mp3",
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio Italia Anni 60",
-          "latencyMs": 1509,
-          "verifiedAt": "2026-12-09T11:40:08.827Z",
-          "score": 62298
+          "latencyMs": 1211,
+          "verifiedAt": "2026-12-10T03:18:47.745Z",
+          "score": 62358
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:16.917Z",
+      "verifiedAt": "2026-12-10T03:18:51.624Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -2503,9 +2501,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://streamingv2.shoutcast.com/radio-zeta",
         "icyName": "RadioZETA",
-        "latencyMs": 2024,
-        "verifiedAt": "2026-12-09T11:40:13.207Z",
-        "score": 77295
+        "latencyMs": 1722,
+        "verifiedAt": "2026-12-10T03:18:50.389Z",
+        "score": 77356
       },
       "fallbacks": [
         {
@@ -2520,16 +2518,16 @@
           "sampling": 24000,
           "bitDepth": 0,
           "icyName": "RadioZETA",
-          "latencyMs": 3672,
-          "verifiedAt": "2026-12-09T11:40:11.183Z",
-          "score": 68666
+          "latencyMs": 2733,
+          "verifiedAt": "2026-12-10T03:18:48.667Z",
+          "score": 68853
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:15.191Z",
+      "verifiedAt": "2026-12-10T03:18:50.417Z",
       "tags": "",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-zeta.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-zeta.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radiozeta.rtl.it/favicon-96x96.png"
     },
@@ -2547,41 +2545,41 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream",
+        "url": "http://dreamsiteradiocp2.com:8016/stream",
         "codec": "AAC",
-        "bitrate": 65,
+        "bitrate": 64,
         "hls": 0,
         "source": "radio-browser",
         "identityConfidence": 100,
-        "stationuuid": "e76db104-6f04-4b90-92a1-cbdfe3e35180",
-        "finalUrl": "https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream",
+        "stationuuid": "b6aecc0a-7709-11e9-8b97-52543be04c81",
+        "finalUrl": "http://dreamsiteradiocp2.com:8016/stream",
         "sampling": 22050,
         "bitDepth": 0,
         "icyName": "RADIO MARIA ITALIA",
-        "latencyMs": 2362,
-        "verifiedAt": "2026-12-09T11:40:10.673Z",
-        "score": 65828
+        "latencyMs": 1342,
+        "verifiedAt": "2026-12-10T03:18:49.778Z",
+        "score": 65932
       },
       "fallbacks": [
         {
-          "url": "http://dreamsiteradiocp2.com:8016/stream",
+          "url": "https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream",
           "codec": "AAC",
           "bitrate": 62,
           "hls": 0,
           "source": "radio-browser",
           "identityConfidence": 100,
-          "stationuuid": "b6aecc0a-7709-11e9-8b97-52543be04c81",
-          "finalUrl": "http://dreamsiteradiocp2.com:8016/stream",
+          "stationuuid": "e76db104-6f04-4b90-92a1-cbdfe3e35180",
+          "finalUrl": "https://dreamsiteradiocp4.com/proxy/rmitaliamontecarlo?mp=/stream",
           "sampling": 22050,
           "bitDepth": 0,
           "icyName": "RADIO MARIA ITALIA",
-          "latencyMs": 1623,
-          "verifiedAt": "2026-12-09T11:40:12.296Z",
-          "score": 65675
+          "latencyMs": 1816,
+          "verifiedAt": "2026-12-10T03:18:48.435Z",
+          "score": 65637
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:15.874Z",
+      "verifiedAt": "2026-12-10T03:18:51.801Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -2602,10 +2600,10 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:40:15.326Z",
+      "verifiedAt": "2026-12-10T03:18:52.644Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-sportiva.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-sportiva.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png"
     },
@@ -2635,9 +2633,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://sr15.inmystream.it:8000/stream",
         "icyName": "LATTEMIELE",
-        "latencyMs": 2564,
-        "verifiedAt": "2026-12-09T11:40:14.839Z",
-        "score": 77187
+        "latencyMs": 2266,
+        "verifiedAt": "2026-12-10T03:18:50.844Z",
+        "score": 77247
       },
       "fallbacks": [
         {
@@ -2652,16 +2650,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "LATTEMIELE",
-          "latencyMs": 2488,
-          "verifiedAt": "2026-12-09T11:40:17.327Z",
-          "score": 74902
+          "latencyMs": 1942,
+          "verifiedAt": "2026-12-10T03:18:52.786Z",
+          "score": 75012
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:19.019Z",
+      "verifiedAt": "2026-12-10T03:18:52.948Z",
       "tags": "musica italiana",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-lattemiele.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-lattemiele.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.lattemiele.com/wp-content/uploads/2020/07/cropped-logo-autore-lm-32x32.png"
     },
@@ -2680,7 +2678,7 @@
       "best": {
         "url": "https://kisskiss.fluidstream.eu/ibiza.aac?FLID=6",
         "codec": "AAC",
-        "bitrate": 97,
+        "bitrate": 96,
         "sampling": 22050,
         "bitDepth": 0,
         "hls": 0,
@@ -2690,9 +2688,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://kisskiss.fluidstream.eu/ibiza.aac?FLID=6",
         "icyName": "Radio Ibiza",
-        "latencyMs": 2421,
-        "verifiedAt": "2026-12-09T11:40:16.817Z",
-        "score": 71316
+        "latencyMs": 1358,
+        "verifiedAt": "2026-12-10T03:18:53.175Z",
+        "score": 71428
       },
       "fallbacks": [
         {
@@ -2707,16 +2705,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Radio Ibiza",
-          "latencyMs": 1791,
-          "verifiedAt": "2026-12-09T11:40:14.396Z",
-          "score": 62242
+          "latencyMs": 1674,
+          "verifiedAt": "2026-12-10T03:18:51.817Z",
+          "score": 62265
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:16.817Z",
+      "verifiedAt": "2026-12-10T03:18:53.175Z",
       "tags": "dance,electronica,napoli",
       "language": "italian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-ibiza.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/it-radio-ibiza.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radioibiza.it/wp-content/uploads/2021/07/cropped-favicon-ibiza-180x180.png"
     },
@@ -2736,7 +2734,7 @@
       "best": {
         "url": "https://rusradio.hostingradio.ru/rusradio96.aacp",
         "codec": "AAC",
-        "bitrate": 111,
+        "bitrate": 109,
         "sampling": 44100,
         "bitDepth": 0,
         "hls": 0,
@@ -2746,11 +2744,27 @@
         "identityConfidence": 100,
         "finalUrl": "https://rusradio.hostingradio.ru/rusradio96.aacp",
         "icyName": "",
-        "latencyMs": 4700,
-        "verifiedAt": "2026-12-09T11:40:17.634Z",
-        "score": 72260
+        "latencyMs": 2714,
+        "verifiedAt": "2026-12-10T03:18:53.501Z",
+        "score": 72457
       },
       "fallbacks": [
+        {
+          "url": "https://edge43.cdn.bitflip.ee:8888/RR_AAC?_i=032a9d6b&no-cache=1710341223893",
+          "codec": "AAC",
+          "bitrate": 89,
+          "hls": 0,
+          "source": "radio-browser",
+          "identityConfidence": 92,
+          "stationuuid": "f1e01133-8ef0-4b71-b77b-d2728eb726ee",
+          "finalUrl": "https://edge43.cdn.bitflip.ee:8888/RR_AAC?_i=032a9d6b&no-cache=1710341223893",
+          "sampling": 24000,
+          "bitDepth": 0,
+          "icyName": "Russkoe Radio Stream",
+          "latencyMs": 4770,
+          "verifiedAt": "2026-12-10T03:18:58.271Z",
+          "score": 67506
+        },
         {
           "url": "https://rusradio.hostingradio.ru/rusradio128.mp3",
           "codec": "MP3",
@@ -2764,16 +2778,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://rusradio.hostingradio.ru/rusradio128.mp3",
           "icyName": "",
-          "latencyMs": 1089,
-          "verifiedAt": "2026-12-09T11:40:24.224Z",
-          "score": 64682
+          "latencyMs": 796,
+          "verifiedAt": "2026-12-10T03:18:59.068Z",
+          "score": 64741
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:24.224Z",
+      "verifiedAt": "2026-12-10T03:18:59.068Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-russkoe-radio.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-russkoe-radio.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://rusradio.ru/uploads/c9/5f/2b5731686624191ced4821aa09a9.jpg"
     },
@@ -2803,9 +2817,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://ep256.hostingradio.ru:8052/europaplus256.mp3",
         "icyName": "Europa Plus 320k",
-        "latencyMs": 5186,
-        "verifiedAt": "2026-12-09T11:40:18.081Z",
-        "score": 63863
+        "latencyMs": 3178,
+        "verifiedAt": "2026-12-10T03:18:53.898Z",
+        "score": 64264
       },
       "fallbacks": [
         {
@@ -2819,16 +2833,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Europa Plus 320k",
-          "latencyMs": 4770,
-          "verifiedAt": "2026-12-09T11:40:26.201Z",
-          "score": 62466
+          "latencyMs": 1161,
+          "verifiedAt": "2026-12-10T03:18:56.239Z",
+          "score": 63188
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:26.202Z",
+      "verifiedAt": "2026-12-10T03:18:56.239Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-europa-plus.jpg?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-europa-plus.jpg?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://liveam.tv/img/2494.jpg"
     },
@@ -2849,10 +2863,10 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:19.786Z",
+      "verifiedAt": "2026-12-10T03:18:52.934Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-avtoradio.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-avtoradio.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.avtoradio.ru/design/images/icons/apple-touch-icon-precomposed.png"
     },
@@ -2870,32 +2884,51 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "http://hls-01-retro.emgsound.ru/12/128/playlist.m3u8?hlssid=d1abe51f252f4fb3b933f43f74ffdfd2",
+        "url": "http://hls-01-retro.emgsound.ru/12/128/playlist.m3u8?hlssid=7275fbf79efe4917b4f66fb65c5cb816",
         "source": "iprd",
         "identityConfidence": 94,
-        "finalUrl": "http://hls-01-retro.emgsound.ru/12/128/playlist.m3u8?hlssid=d1abe51f252f4fb3b933f43f74ffdfd2",
+        "finalUrl": "http://hls-01-retro.emgsound.ru/12/128/playlist.m3u8?hlssid=7275fbf79efe4917b4f66fb65c5cb816",
         "codec": "AAC",
         "bitrate": 132,
         "hls": 1,
-        "latencyMs": 3463,
-        "verifiedAt": "2026-12-09T11:40:28.597Z",
-        "score": 72527
+        "latencyMs": 855,
+        "verifiedAt": "2026-12-10T03:18:59.232Z",
+        "score": 73049
       },
       "fallbacks": [
         {
-          "url": "http://retroserver.streamr.ru:8043/retro128",
-          "source": "iprd",
-          "identityConfidence": 94,
-          "finalUrl": "http://retroserver.streamr.ru:8043/retro128",
+          "url": "http://retroserver.streamr.ru:8043/retro256.mp3",
           "codec": "MP3",
           "bitrate": 128,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
+          "trusted": true,
+          "official": false,
+          "source": "curated",
+          "identityConfidence": 100,
+          "finalUrl": "http://retroserver.streamr.ru:8043/retro256.mp3",
           "icyName": "Retro FM 320k",
-          "latencyMs": 2481,
-          "verifiedAt": "2026-12-09T11:40:31.078Z",
-          "score": 62924
+          "latencyMs": 3026,
+          "verifiedAt": "2026-12-10T03:18:58.377Z",
+          "score": 64295
+        },
+        {
+          "url": "https://retro.hostingradio.ru:8014/retro320.mp3",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampling": 44100,
+          "bitDepth": 0,
+          "hls": 0,
+          "trusted": true,
+          "official": false,
+          "source": "curated",
+          "identityConfidence": 100,
+          "finalUrl": "https://retro.hostingradio.ru:8014/retro320.mp3",
+          "icyName": "Retro FM 320k",
+          "latencyMs": 3993,
+          "verifiedAt": "2026-12-10T03:18:55.351Z",
+          "score": 64101
         },
         {
           "url": "http://europaplus.hostingradio.ru:8014/retro320.mp3",
@@ -2908,16 +2941,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Retro FM 320k",
-          "latencyMs": 3164,
-          "verifiedAt": "2026-12-09T11:40:34.242Z",
-          "score": 62787
+          "latencyMs": 2480,
+          "verifiedAt": "2026-12-10T03:19:04.275Z",
+          "score": 62924
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:34.242Z",
+      "verifiedAt": "2026-12-10T03:19:04.275Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-retro-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-retro-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://retrofm.ru/tg.png"
     },
@@ -2933,14 +2966,30 @@
       "genre": "",
       "homepage": "https://smotrim.ru/radiomayak",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+        "codec": "MP3",
+        "bitrate": 192,
+        "sampling": 48000,
+        "bitDepth": 0,
+        "hls": 0,
+        "trusted": true,
+        "official": false,
+        "source": "curated",
+        "identityConfidence": 100,
+        "finalUrl": "http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps",
+        "icyName": "Radio Mayak FM",
+        "latencyMs": 1085,
+        "verifiedAt": "2026-12-10T03:18:53.490Z",
+        "score": 71083
+      },
       "fallbacks": [],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:50.292Z",
+      "verifiedAt": "2026-12-10T03:19:20.994Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-mayak.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-mayak.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://cdn.smotrim.ru/static/front/favicon/apple-touch-icon.png"
     },
@@ -2958,28 +3007,27 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
+        "url": "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
         "codec": "MP3",
         "bitrate": 192,
+        "hls": 0,
+        "source": "radio-browser",
+        "identityConfidence": 92,
+        "stationuuid": "2140fa4a-7c5a-41be-9b93-5c9ae34bb93f",
+        "finalUrl": "https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
         "sampling": 48000,
         "bitDepth": 0,
-        "hls": 0,
-        "trusted": true,
-        "official": false,
-        "source": "curated",
-        "identityConfidence": 100,
-        "finalUrl": "http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_192kbps",
         "icyName": "Radio Vesti FM",
-        "latencyMs": 4667,
-        "verifiedAt": "2026-12-09T11:40:22.682Z",
-        "score": 70367
+        "latencyMs": 828,
+        "verifiedAt": "2026-12-10T03:18:59.575Z",
+        "score": 68594
       },
       "fallbacks": [],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:44.685Z",
+      "verifiedAt": "2026-12-10T03:19:16.078Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-vesti-fm.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-vesti-fm.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://smotrim.ru/favicon.ico"
     },
@@ -2995,14 +3043,30 @@
       "genre": "",
       "homepage": "https://www.radiorecord.ru/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "https://radiorecord.hostingradio.ru/rr_main96.aacp",
+        "codec": "AAC",
+        "bitrate": 99,
+        "sampling": 44100,
+        "bitDepth": 0,
+        "hls": 0,
+        "trusted": true,
+        "official": false,
+        "source": "curated",
+        "identityConfidence": 100,
+        "finalUrl": "https://radiorecord.hostingradio.ru/rr_main96.aacp",
+        "icyName": "",
+        "latencyMs": 4827,
+        "verifiedAt": "2026-12-10T03:18:58.277Z",
+        "score": 71035
+      },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:22.489Z",
+      "verifiedAt": "2026-12-10T03:18:58.463Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-record.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-record.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiorecord.ru/icons/apple-touch-icon.png"
     },
@@ -3022,7 +3086,7 @@
       "best": {
         "url": "https://dfm.hostingradio.ru/dfm96.aacp",
         "codec": "AAC",
-        "bitrate": 111,
+        "bitrate": 109,
         "sampling": 44100,
         "bitDepth": 0,
         "hls": 0,
@@ -3032,9 +3096,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://dfm.hostingradio.ru/dfm96.aacp",
         "icyName": "",
-        "latencyMs": 4357,
-        "verifiedAt": "2026-12-09T11:40:21.566Z",
-        "score": 72329
+        "latencyMs": 2875,
+        "verifiedAt": "2026-12-10T03:18:56.115Z",
+        "score": 72425
       },
       "fallbacks": [
         {
@@ -3043,14 +3107,14 @@
           "identityConfidence": 94,
           "finalUrl": "https://dfm-dfmrusdance.hostingradio.ru/dfmrusdance96.aacp?0.9987259013359274",
           "codec": "AAC",
-          "bitrate": 97,
+          "bitrate": 96,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "radio name",
-          "latencyMs": 4017,
-          "verifiedAt": "2026-12-09T11:40:35.853Z",
-          "score": 69517
+          "latencyMs": 2639,
+          "verifiedAt": "2026-12-10T03:19:03.694Z",
+          "score": 69692
         },
         {
           "url": "https://dfm.hostingradio.ru/dfm96.aacp?0.28225617725168517",
@@ -3064,14 +3128,14 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "",
-          "latencyMs": 1103,
-          "verifiedAt": "2026-12-09T11:40:28.896Z",
-          "score": 68939
+          "latencyMs": 843,
+          "verifiedAt": "2026-12-10T03:18:58.935Z",
+          "score": 68991
         },
         {
           "url": "https://dfm.hostingradio.ru/dfm96.aacp?5c80d70c",
           "codec": "AAC",
-          "bitrate": 98,
+          "bitrate": 97,
           "hls": 0,
           "source": "radio-browser",
           "identityConfidence": 92,
@@ -3080,16 +3144,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "",
-          "latencyMs": 2939,
-          "verifiedAt": "2026-12-09T11:40:31.836Z",
-          "score": 68772
+          "latencyMs": 2120,
+          "verifiedAt": "2026-12-10T03:19:01.055Z",
+          "score": 68836
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:35.853Z",
+      "verifiedAt": "2026-12-10T03:19:03.694Z",
       "tags": "club,dance,edm,electronic,pop dance",
       "language": "russian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-dfm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-dfm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://dfm.ru/apple-icon.png?89a679abe9af8ca2"
     },
@@ -3108,7 +3172,7 @@
       "qualityTier": "",
       "health": "ok",
       "best": {
-        "url": "http://hls-01-gpm.hostingradio.ru/energyfm49673/128/playlist.m3u8?hlssid=8e48e550789743478ce605d1bc53bc4c",
+        "url": "http://hls-01-gpm.hostingradio.ru/energyfm49673/128/playlist.m3u8?hlssid=30be3c2f6ed542cba9ed65ffc03d5adf",
         "codec": "AAC",
         "bitrate": 128,
         "sampling": 0,
@@ -3118,19 +3182,18 @@
         "official": false,
         "source": "curated",
         "identityConfidence": 100,
-        "finalUrl": "http://hls-01-gpm.hostingradio.ru/energyfm49673/128/playlist.m3u8?hlssid=8e48e550789743478ce605d1bc53bc4c",
-        "latencyMs": 4385,
-        "verifiedAt": "2026-12-09T11:40:22.121Z",
-        "score": 73423
+        "finalUrl": "http://hls-01-gpm.hostingradio.ru/energyfm49673/128/playlist.m3u8?hlssid=30be3c2f6ed542cba9ed65ffc03d5adf",
+        "latencyMs": 1278,
+        "verifiedAt": "2026-12-10T03:18:55.054Z",
+        "score": 74044
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:24.408Z",
+      "verifiedAt": "2026-12-10T03:18:55.686Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-energy.png?v=2026-12-09T11%3A41%3A04.822Z",
-      "logoSource": "provider-cache",
-      "originalLogoUrl": "https://www.energyfm.ru/design/images/site-design/logo/Logo_180x180px.png"
+      "logoUrl": "",
+      "logoSource": ""
     },
     {
       "id": "ru-dorozhnoe-radio",
@@ -3158,9 +3221,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://dorognoe.hostingradio.ru:8000/radio",
         "icyName": "Dorognoe Radio",
-        "latencyMs": 4017,
-        "verifiedAt": "2026-12-09T11:40:23.392Z",
-        "score": 83297
+        "latencyMs": 1574,
+        "verifiedAt": "2026-12-10T03:18:55.027Z",
+        "score": 83785
       },
       "fallbacks": [
         {
@@ -3176,9 +3239,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://dorognoe.hostingradio.ru:8000/dorognoe",
           "icyName": "Dorognoe Radio",
-          "latencyMs": 4831,
-          "verifiedAt": "2026-12-09T11:40:28.223Z",
-          "score": 57534
+          "latencyMs": 2105,
+          "verifiedAt": "2026-12-10T03:18:57.131Z",
+          "score": 58079
         },
         {
           "url": "https://dorognoe.hostingradio.ru/dorognoe",
@@ -3192,16 +3255,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "Dorognoe Radio",
-          "latencyMs": 3581,
-          "verifiedAt": "2026-12-09T11:40:31.804Z",
-          "score": 55244
+          "latencyMs": 2080,
+          "verifiedAt": "2026-12-10T03:18:59.212Z",
+          "score": 55544
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:31.804Z",
+      "verifiedAt": "2026-12-10T03:18:59.212Z",
       "tags": "classic hits,russian hits",
       "language": "russian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-dorozhnoe-radio.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-dorozhnoe-radio.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://dorognoe.ru/assets/default/i/fav_114x114.png"
     },
@@ -3217,14 +3280,29 @@
       "genre": "",
       "homepage": "https://www.humorfm.ru/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "https://gpm.hostingradio.ru/gpm-humorfm495.aacp",
+        "codec": "AAC",
+        "bitrate": 93,
+        "hls": 0,
+        "source": "radio-browser",
+        "identityConfidence": 92,
+        "stationuuid": "780b212d-189c-45e2-828d-76cc6164ef5f",
+        "finalUrl": "https://gpm.hostingradio.ru/gpm-humorfm495.aacp",
+        "sampling": 44100,
+        "bitDepth": 0,
+        "icyName": "Humor-MSK",
+        "latencyMs": 3175,
+        "verifiedAt": "2026-12-10T03:19:00.469Z",
+        "score": 68225
+      },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:28.530Z",
+      "verifiedAt": "2026-12-10T03:19:00.469Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-humor-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-humor-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.veseloeradio.ru/design/images/assets/img/icons/touch-icon-ipad.png"
     },
@@ -3254,13 +3332,31 @@
         "identityConfidence": 100,
         "finalUrl": "http://chanson.hostingradio.ru:8041/chanson128.mp3",
         "icyName": "CHANSON-MSK",
-        "latencyMs": 1680,
-        "verifiedAt": "2026-12-09T11:40:30.606Z",
-        "score": 64564
+        "latencyMs": 753,
+        "verifiedAt": "2026-12-10T03:19:00.159Z",
+        "score": 64749
       },
-      "fallbacks": [],
+      "fallbacks": [
+        {
+          "url": "https://chanson.hostingradio.ru:8041/chanson256.mp3",
+          "codec": "MP3",
+          "bitrate": 128,
+          "sampling": 48000,
+          "bitDepth": 0,
+          "hls": 0,
+          "trusted": true,
+          "official": false,
+          "source": "curated",
+          "identityConfidence": 100,
+          "finalUrl": "https://chanson.hostingradio.ru:8041/chanson256.mp3",
+          "icyName": "",
+          "latencyMs": 2200,
+          "verifiedAt": "2026-12-10T03:18:59.406Z",
+          "score": 64460
+        }
+      ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:30.606Z",
+      "verifiedAt": "2026-12-10T03:19:00.159Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -3292,9 +3388,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://nashe1.hostingradio.ru/nashe-256",
         "icyName": "NASHE Radio (Moscow) 101.8 FM",
-        "latencyMs": 4456,
-        "verifiedAt": "2026-12-09T11:40:29.060Z",
-        "score": 76809
+        "latencyMs": 2343,
+        "verifiedAt": "2026-12-10T03:19:01.148Z",
+        "score": 77231
       },
       "fallbacks": [
         {
@@ -3310,9 +3406,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://nashe3.hostingradio.ru/nashe-128.mp3",
           "icyName": "NASHE Radio (Moscow) 101.8 FM",
-          "latencyMs": 2404,
-          "verifiedAt": "2026-12-09T11:40:31.465Z",
-          "score": 64419
+          "latencyMs": 1463,
+          "verifiedAt": "2026-12-10T03:19:02.611Z",
+          "score": 64607
         },
         {
           "url": "http://nashe.streamr.ru/nashe-128.mp3",
@@ -3325,9 +3421,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "NASHE Radio (Moscow) 101.8 FM",
-          "latencyMs": 2284,
-          "verifiedAt": "2026-12-09T11:40:35.144Z",
-          "score": 62963
+          "latencyMs": 1320,
+          "verifiedAt": "2026-12-10T03:19:04.700Z",
+          "score": 63156
         },
         {
           "url": "http://nashe1.hostingradio.ru/nashe-128.mp3",
@@ -3341,17 +3437,18 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "NASHE Radio (Moscow) 101.8 FM",
-          "latencyMs": 1395,
-          "verifiedAt": "2026-12-09T11:40:32.860Z",
-          "score": 62081
+          "latencyMs": 769,
+          "verifiedAt": "2026-12-10T03:19:03.380Z",
+          "score": 62206
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:35.144Z",
+      "verifiedAt": "2026-12-10T03:19:04.700Z",
       "tags": "live air",
       "language": "russian",
-      "logoUrl": "",
-      "logoSource": ""
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-nashe-radio.ico?v=2026-12-10T03%3A19%3A29.012Z",
+      "logoSource": "provider-cache",
+      "originalLogoUrl": "https://www.nashe.ru/favicons/favicon.ico"
     },
     {
       "id": "ru-radio-dacha",
@@ -3365,14 +3462,30 @@
       "genre": "",
       "homepage": "https://radiodacha.ru/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "https://listen2.vdfm.ru:8000/dacha",
+        "codec": "MP3",
+        "bitrate": 128,
+        "sampling": 44100,
+        "bitDepth": 0,
+        "hls": 0,
+        "trusted": true,
+        "official": false,
+        "source": "curated",
+        "identityConfidence": 100,
+        "finalUrl": "https://listen2.vdfm.ru:8000/dacha",
+        "icyName": "",
+        "latencyMs": 3418,
+        "verifiedAt": "2026-12-10T03:19:03.836Z",
+        "score": 64216
+      },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:36.182Z",
+      "verifiedAt": "2026-12-10T03:19:07.022Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-dacha.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-dacha.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiodacha.ru/favicon.ico"
     },
@@ -3402,9 +3515,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://silverrain.hostingradio.ru/silver128.mp3",
         "icyName": "",
-        "latencyMs": 2325,
-        "verifiedAt": "2026-12-09T11:40:34.003Z",
-        "score": 64435
+        "latencyMs": 1174,
+        "verifiedAt": "2026-12-10T03:19:03.587Z",
+        "score": 64665
       },
       "fallbacks": [
         {
@@ -3420,18 +3533,18 @@
           "identityConfidence": 100,
           "finalUrl": "https://silverrain.hostingradio.ru/silver128.mp3",
           "icyName": "",
-          "latencyMs": 4572,
-          "verifiedAt": "2026-12-09T11:40:31.679Z",
-          "score": 63986
+          "latencyMs": 2358,
+          "verifiedAt": "2026-12-10T03:19:02.413Z",
+          "score": 64428
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:34.004Z",
+      "verifiedAt": "2026-12-10T03:19:03.587Z",
       "tags": "news talk music",
       "language": "russian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-silver-rain.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-silver-rain.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
-      "originalLogoUrl": "https://silver.ru/apple-touch-icon.png"
+      "originalLogoUrl": "https://silver.ru/favicon.ico"
     },
     {
       "id": "ru-business-fm",
@@ -3459,9 +3572,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://bfm.hostingradio.ru:9075/fm",
         "icyName": "",
-        "latencyMs": 4574,
-        "verifiedAt": "2026-12-09T11:40:33.958Z",
-        "score": 76785
+        "latencyMs": 2562,
+        "verifiedAt": "2026-12-10T03:19:03.096Z",
+        "score": 77188
       },
       "fallbacks": [
         {
@@ -3475,16 +3588,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "BFM",
-          "latencyMs": 2450,
-          "verifiedAt": "2026-12-09T11:40:36.408Z",
-          "score": 56530
+          "latencyMs": 1393,
+          "verifiedAt": "2026-12-10T03:19:04.490Z",
+          "score": 56741
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:36.408Z",
+      "verifiedAt": "2026-12-10T03:19:04.490Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-business-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-business-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.bfm.ru/apple-touch-icon.png"
     },
@@ -3514,16 +3627,16 @@
         "identityConfidence": 100,
         "finalUrl": "http://kommersant77.hostingradio.ru:8016/kommersant128.mp3",
         "icyName": "Kommersant FM",
-        "latencyMs": 3717,
-        "verifiedAt": "2026-12-09T11:40:34.713Z",
-        "score": 64157
+        "latencyMs": 2915,
+        "verifiedAt": "2026-12-10T03:19:03.334Z",
+        "score": 64317
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:40.215Z",
+      "verifiedAt": "2026-12-10T03:19:08.835Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-kommersant-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-kommersant-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://iv.kommersant.ru/contentflex/images/apple-touch-icon-120x120.png"
     },
@@ -3543,7 +3656,7 @@
       "best": {
         "url": "https://montecarlo.hostingradio.ru/montecarlo96.aacp",
         "codec": "AAC",
-        "bitrate": 95,
+        "bitrate": 98,
         "sampling": 44100,
         "bitDepth": 0,
         "hls": 0,
@@ -3553,9 +3666,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://montecarlo.hostingradio.ru/montecarlo96.aacp",
         "icyName": "",
-        "latencyMs": 3741,
-        "verifiedAt": "2026-12-09T11:40:36.368Z",
-        "score": 70852
+        "latencyMs": 2801,
+        "verifiedAt": "2026-12-10T03:19:04.142Z",
+        "score": 71340
       },
       "fallbacks": [
         {
@@ -3571,9 +3684,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://montecarlo.hostingradio.ru/montecarlo128.mp3",
           "icyName": "",
-          "latencyMs": 1457,
-          "verifiedAt": "2026-12-09T11:40:40.556Z",
-          "score": 64609
+          "latencyMs": 964,
+          "verifiedAt": "2026-12-10T03:19:07.116Z",
+          "score": 64707
         },
         {
           "url": "https://montecarlo.hostingradio.ru/montecarlo128.mp3",
@@ -3588,16 +3701,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://montecarlo.hostingradio.ru/montecarlo128.mp3",
           "icyName": "",
-          "latencyMs": 2731,
-          "verifiedAt": "2026-12-09T11:40:39.099Z",
-          "score": 64354
+          "latencyMs": 2010,
+          "verifiedAt": "2026-12-10T03:19:06.152Z",
+          "score": 64498
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:40.556Z",
+      "verifiedAt": "2026-12-10T03:19:07.116Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-monte-carlo.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-monte-carlo.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://montecarlo.ru/apple-icon.png?cdc4099e9b48f995"
     },
@@ -3617,7 +3730,7 @@
       "best": {
         "url": "http://maximum.hostingradio.ru/maximum96.aacp",
         "codec": "AAC",
-        "bitrate": 95,
+        "bitrate": 97,
         "hls": 0,
         "source": "radio-browser",
         "identityConfidence": 92,
@@ -3626,9 +3739,9 @@
         "sampling": 44100,
         "bitDepth": 0,
         "icyName": "",
-        "latencyMs": 1563,
-        "verifiedAt": "2026-12-09T11:40:38.850Z",
-        "score": 68747
+        "latencyMs": 885,
+        "verifiedAt": "2026-12-10T03:19:06.129Z",
+        "score": 69083
       },
       "fallbacks": [
         {
@@ -3644,9 +3757,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://maximum.hostingradio.ru/maximum128.mp3",
           "icyName": "",
-          "latencyMs": 2926,
-          "verifiedAt": "2026-12-09T11:40:37.287Z",
-          "score": 64315
+          "latencyMs": 1296,
+          "verifiedAt": "2026-12-10T03:19:05.244Z",
+          "score": 64641
         },
         {
           "url": "https://maximum.hostingradio.ru/maximum128.mp3",
@@ -3660,16 +3773,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "",
-          "latencyMs": 2950,
-          "verifiedAt": "2026-12-09T11:40:42.003Z",
-          "score": 61770
+          "latencyMs": 2049,
+          "verifiedAt": "2026-12-10T03:19:08.375Z",
+          "score": 61950
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:42.004Z",
+      "verifiedAt": "2026-12-10T03:19:08.376Z",
       "tags": "",
       "language": "english,russian",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-maximum.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-maximum.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://maximum.ru/favicon.ico?60bb89f8ad0d0a04"
     },
@@ -3689,10 +3802,10 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:37.948Z",
+      "verifiedAt": "2026-12-10T03:19:05.789Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-relax-fm.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-relax-fm.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://relax-fm.ru/design/images/img_for_design/icons/new/apple-touch-icon-precomposed.png"
     },
@@ -3709,14 +3822,30 @@
       "genre": "",
       "homepage": "https://radiojazzfm.ru/",
       "qualityTier": "",
-      "health": "offline",
-      "best": null,
+      "health": "ok",
+      "best": {
+        "url": "https://jfm1.hostingradio.ru:14536/sjstream.mp3",
+        "codec": "MP3",
+        "bitrate": 128,
+        "sampling": 44100,
+        "bitDepth": 0,
+        "hls": 0,
+        "trusted": true,
+        "official": false,
+        "source": "curated",
+        "identityConfidence": 100,
+        "finalUrl": "https://jfm1.hostingradio.ru:14536/sjstream.mp3",
+        "icyName": "Smooth Jazz",
+        "latencyMs": 4818,
+        "verifiedAt": "2026-12-10T03:19:10.274Z",
+        "score": 63936
+      },
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:40:41.461Z",
+      "verifiedAt": "2026-12-10T03:19:10.274Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-jazz.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-radio-jazz.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radiojazzfm.ru/favicons/favicon.ico"
     },
@@ -3745,16 +3874,16 @@
         "sampling": 48000,
         "bitDepth": 0,
         "icyName": "HUMOR",
-        "latencyMs": 3069,
-        "verifiedAt": "2026-12-09T11:40:40.934Z",
-        "score": 74546
+        "latencyMs": 3013,
+        "verifiedAt": "2026-12-10T03:19:08.699Z",
+        "score": 74557
       },
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:46.434Z",
+      "verifiedAt": "2026-12-10T03:19:14.200Z",
       "tags": "classical",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-love-radio.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-love-radio.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.loveradio.ru/favicon.ico"
     },
@@ -3784,9 +3913,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://air2.amgradio.ru/RusHit-MSK",
         "icyName": "",
-        "latencyMs": 2357,
-        "verifiedAt": "2026-12-09T11:40:41.462Z",
-        "score": 64429
+        "latencyMs": 1656,
+        "verifiedAt": "2026-12-10T03:19:08.706Z",
+        "score": 64569
       },
       "fallbacks": [
         {
@@ -3801,16 +3930,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "",
-          "latencyMs": 2129,
-          "verifiedAt": "2026-12-09T11:40:39.105Z",
-          "score": 61934
+          "latencyMs": 1542,
+          "verifiedAt": "2026-12-10T03:19:07.050Z",
+          "score": 62052
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:41.462Z",
+      "verifiedAt": "2026-12-10T03:19:08.706Z",
       "tags": "поп-музыка",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-russian-hit.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/ru-russian-hit.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://img.ruhit.fm/public/favicon.ico"
     },
@@ -3840,9 +3969,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://mediacp.jb-radio.net:8001/flac",
         "icyName": "JB Radio",
-        "latencyMs": 1889,
-        "verifiedAt": "2026-12-09T11:40:40.275Z",
-        "score": 128632
+        "latencyMs": 2299,
+        "verifiedAt": "2026-12-10T03:19:09.204Z",
+        "score": 128550
       },
       "fallbacks": [
         {
@@ -3858,16 +3987,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://mediacp.jb-radio.net:8001/aac",
           "icyName": "JB RADIO2",
-          "latencyMs": 2273,
-          "verifiedAt": "2026-12-09T11:40:42.548Z",
-          "score": 89645
+          "latencyMs": 1790,
+          "verifiedAt": "2026-12-10T03:19:10.994Z",
+          "score": 89742
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:42.952Z",
+      "verifiedAt": "2026-12-10T03:19:11.351Z",
       "tags": "music,rock",
       "language": "english",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-jb-radio-2.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-jb-radio-2.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://jb-radio.net/sites/all/themes/radio4b/favicon.ico"
     },
@@ -3896,15 +4025,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://blueswave.radio:8100/FlacBlues",
         "icyName": "BluesWave Radio",
-        "latencyMs": 1754,
-        "verifiedAt": "2026-12-09T11:40:40.295Z",
-        "score": 137049
+        "latencyMs": 1431,
+        "verifiedAt": "2026-12-10T03:19:09.058Z",
+        "score": 137114
       },
       "fallbacks": [
         {
           "url": "https://blueswave.radio:8100/hifiblues",
           "codec": "AAC",
-          "bitrate": 318,
+          "bitrate": 320,
           "sampling": 48000,
           "bitDepth": 0,
           "hls": 0,
@@ -3914,9 +4043,25 @@
           "identityConfidence": 100,
           "finalUrl": "https://blueswave.radio:8100/hifiblues",
           "icyName": "BluesWave Radio",
-          "latencyMs": 1581,
-          "verifiedAt": "2026-12-09T11:40:41.876Z",
-          "score": 95084
+          "latencyMs": 1098,
+          "verifiedAt": "2026-12-10T03:19:10.156Z",
+          "score": 95380
+        },
+        {
+          "url": "https://blueswave.radio/flacmd",
+          "codec": "MP3",
+          "bitrate": 448,
+          "hls": 0,
+          "source": "radio-browser",
+          "identityConfidence": 92,
+          "stationuuid": "b152cc4c-b065-4b37-9844-07761f3726c0",
+          "finalUrl": "https://blueswave.radio/flacmd",
+          "sampling": 32000,
+          "bitDepth": 0,
+          "icyName": "BluesWave Radio (FLAC Metadata)",
+          "latencyMs": 1144,
+          "verifiedAt": "2026-12-10T03:19:15.907Z",
+          "score": 94131
         },
         {
           "url": "https://blueswave.radio:8002/blues320",
@@ -3931,32 +4076,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://blueswave.radio:8002/blues320",
           "icyName": "BluesWave_Radio_@320",
-          "latencyMs": 1965,
-          "verifiedAt": "2026-12-09T11:40:43.841Z",
-          "score": 85207
-        },
-        {
-          "url": "https://blueswave.radio:8100/icyblues",
-          "codec": "AAC",
-          "bitrate": 126,
-          "hls": 0,
-          "source": "radio-browser",
-          "identityConfidence": 100,
-          "stationuuid": "10010d86-b973-4d28-af1d-f11902262f46",
-          "finalUrl": "https://blueswave.radio:8100/icyblues",
-          "sampling": 48000,
-          "bitDepth": 0,
-          "icyName": "BluesWave Radio",
-          "latencyMs": 988,
-          "verifiedAt": "2026-12-09T11:40:44.829Z",
-          "score": 72202
+          "latencyMs": 1816,
+          "verifiedAt": "2026-12-10T03:19:11.972Z",
+          "score": 85237
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:49.507Z",
+      "verifiedAt": "2026-12-10T03:19:15.907Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-blueswave.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-blueswave.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://blueswave.radio/fm223/wp-content/uploads/2021/10/cropped-BluesWave.Radio_.logo_.512X512-180x180.png"
     },
@@ -3986,16 +4115,16 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.newageradio.gr/listen/hq/radio.flac",
         "icyName": "1st Greek New Age FLAC Radio",
-        "latencyMs": 1602,
-        "verifiedAt": "2026-12-09T11:40:42.682Z",
-        "score": 129080
+        "latencyMs": 1339,
+        "verifiedAt": "2026-12-10T03:19:09.537Z",
+        "score": 129132
       },
       "fallbacks": [],
       "candidatesChecked": 1,
-      "verifiedAt": "2026-12-09T11:40:42.682Z",
+      "verifiedAt": "2026-12-10T03:19:09.537Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-new-age-gr.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-new-age-gr.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://newageradio.gr/favicon.png"
     },
@@ -4014,10 +4143,10 @@
       "best": null,
       "fallbacks": [],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:42.186Z",
+      "verifiedAt": "2026-12-10T03:19:09.405Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-bergeijk.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-bergeijk.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.hitzoeker.nl/apple-touch-icon.png"
     },
@@ -4046,9 +4175,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://mscp4.live-streams.nl:8142/lounge.ogg",
         "icyName": "Pure Lounge Radio",
-        "latencyMs": 1917,
-        "verifiedAt": "2026-12-09T11:40:43.817Z",
-        "score": 135127
+        "latencyMs": 1297,
+        "verifiedAt": "2026-12-10T03:19:10.314Z",
+        "score": 135251
       },
       "fallbacks": [
         {
@@ -4064,16 +4193,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://mscp4.live-streams.nl:8142/lounge.mp3",
           "icyName": "Pure Lounge Radio",
-          "latencyMs": 1485,
-          "verifiedAt": "2026-12-09T11:40:45.302Z",
-          "score": 83803
+          "latencyMs": 1113,
+          "verifiedAt": "2026-12-10T03:19:11.426Z",
+          "score": 83877
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:45.303Z",
+      "verifiedAt": "2026-12-10T03:19:11.427Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-pure-lounge.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-pure-lounge.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://pureloungeradio.com/assets/pure-lounge-logo.png"
     },
@@ -4103,9 +4232,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radioenergy.to/stream",
         "icyName": "Radio Energy Is On",
-        "latencyMs": 1416,
-        "verifiedAt": "2026-12-09T11:40:43.718Z",
-        "score": 135617
+        "latencyMs": 1152,
+        "verifiedAt": "2026-12-10T03:19:10.854Z",
+        "score": 135670
       },
       "fallbacks": [
         {
@@ -4121,14 +4250,14 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radioenergy.to/nrgmp3",
           "icyName": "Radio Energy Is On",
-          "latencyMs": 671,
-          "verifiedAt": "2026-12-09T11:40:45.500Z",
-          "score": 83966
+          "latencyMs": 676,
+          "verifiedAt": "2026-12-10T03:19:12.711Z",
+          "score": 83965
         },
         {
           "url": "https://stream.radioenergy.to/nrgaac",
           "codec": "AAC",
-          "bitrate": 133,
+          "bitrate": 135,
           "sampling": 48000,
           "bitDepth": 0,
           "hls": 0,
@@ -4138,13 +4267,13 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radioenergy.to/nrgaac",
           "icyName": "Radio Energy Is On",
-          "latencyMs": 1110,
-          "verifiedAt": "2026-12-09T11:40:44.828Z",
-          "score": 75178
+          "latencyMs": 1181,
+          "verifiedAt": "2026-12-10T03:19:12.035Z",
+          "score": 75364
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:45.500Z",
+      "verifiedAt": "2026-12-10T03:19:12.712Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
@@ -4176,15 +4305,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radioparadise.com/flac",
         "icyName": "Radio Paradise (flac) - playlist: radioparadise.com",
-        "latencyMs": 374,
-        "verifiedAt": "2026-12-09T11:40:44.058Z",
-        "score": 127435
+        "latencyMs": 308,
+        "verifiedAt": "2026-12-10T03:19:10.885Z",
+        "score": 127448
       },
       "fallbacks": [
         {
           "url": "https://stream.radioparadise.com/aac-320",
           "codec": "AAC",
-          "bitrate": 320,
+          "bitrate": 317,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
@@ -4194,9 +4323,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radioparadise.com/aac-320",
           "icyName": "Radio Paradise (320k aac)",
-          "latencyMs": 725,
-          "verifiedAt": "2026-12-09T11:40:44.784Z",
-          "score": 93955
+          "latencyMs": 309,
+          "verifiedAt": "2026-12-10T03:19:11.194Z",
+          "score": 93738
         },
         {
           "url": "http://stream-dc1.radioparadise.com/aac-320",
@@ -4204,14 +4333,14 @@
           "identityConfidence": 94,
           "finalUrl": "http://stream-dc1.radioparadise.com/aac-320",
           "codec": "AAC",
-          "bitrate": 324,
+          "bitrate": 322,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise (320k aac)",
-          "latencyMs": 384,
-          "verifiedAt": "2026-12-09T11:40:45.168Z",
-          "score": 92943
+          "latencyMs": 229,
+          "verifiedAt": "2026-12-10T03:19:11.423Z",
+          "score": 92774
         },
         {
           "url": "http://stream-uk1.radioparadise.com/aac-320",
@@ -4219,21 +4348,21 @@
           "identityConfidence": 94,
           "finalUrl": "http://stream-uk1.radioparadise.com/aac-320",
           "codec": "AAC",
-          "bitrate": 320,
+          "bitrate": 321,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise (320k aac)",
-          "latencyMs": 1686,
-          "verifiedAt": "2026-12-09T11:40:49.113Z",
-          "score": 92283
+          "latencyMs": 589,
+          "verifiedAt": "2026-12-10T03:19:14.532Z",
+          "score": 92602
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:49.167Z",
+      "verifiedAt": "2026-12-10T03:19:14.585Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-main.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-main.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radioparadise.com/apple-touch-icon.png"
     },
@@ -4262,9 +4391,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radioparadise.com/mellow-flac",
         "icyName": "Radio Paradise: Mellow Mix (flac) - playlist: radioparadise.com",
-        "latencyMs": 424,
-        "verifiedAt": "2026-12-09T11:40:43.402Z",
-        "score": 127425
+        "latencyMs": 335,
+        "verifiedAt": "2026-12-10T03:19:10.656Z",
+        "score": 127443
       },
       "fallbacks": [
         {
@@ -4273,14 +4402,14 @@
           "identityConfidence": 94,
           "finalUrl": "http://stream.radioparadise.com/mellow-320",
           "codec": "AAC",
-          "bitrate": 322,
+          "bitrate": 320,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Mellow Mix (320k aac)",
-          "latencyMs": 197,
-          "verifiedAt": "2026-12-09T11:40:47.289Z",
-          "score": 92781
+          "latencyMs": 155,
+          "verifiedAt": "2026-12-10T03:19:13.661Z",
+          "score": 92589
         },
         {
           "url": "http://stream.radioparadise.com/mellow-128",
@@ -4293,9 +4422,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Mellow Mix (128k aac)",
-          "latencyMs": 325,
-          "verifiedAt": "2026-12-09T11:40:43.727Z",
-          "score": 73355
+          "latencyMs": 205,
+          "verifiedAt": "2026-12-10T03:19:10.861Z",
+          "score": 73379
         },
         {
           "url": "http://stream.radioparadise.com/mellow-192",
@@ -4308,16 +4437,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Mellow Mix (192k mp3)",
-          "latencyMs": 381,
-          "verifiedAt": "2026-12-09T11:40:44.108Z",
-          "score": 69744
+          "latencyMs": 209,
+          "verifiedAt": "2026-12-10T03:19:11.070Z",
+          "score": 69778
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:47.289Z",
+      "verifiedAt": "2026-12-10T03:19:13.661Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-mellow.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-mellow.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radioparadise.com/apple-touch-icon.png"
     },
@@ -4346,9 +4475,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radioparadise.com/rock-flac",
         "icyName": "Radio Paradise: Rock Mix (flac) - playlist: radioparadise.com",
-        "latencyMs": 197,
-        "verifiedAt": "2026-12-09T11:40:43.851Z",
-        "score": 127471
+        "latencyMs": 203,
+        "verifiedAt": "2026-12-10T03:19:11.036Z",
+        "score": 127469
       },
       "fallbacks": [
         {
@@ -4362,9 +4491,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Rock Mix (320k aac)",
-          "latencyMs": 759,
-          "verifiedAt": "2026-12-09T11:40:44.611Z",
-          "score": 92568
+          "latencyMs": 153,
+          "verifiedAt": "2026-12-10T03:19:11.189Z",
+          "score": 92689
         },
         {
           "url": "http://stream.radioparadise.com/rock-128",
@@ -4377,9 +4506,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Rock Mix (128k aac)",
-          "latencyMs": 196,
-          "verifiedAt": "2026-12-09T11:40:44.807Z",
-          "score": 73481
+          "latencyMs": 156,
+          "verifiedAt": "2026-12-10T03:19:11.345Z",
+          "score": 73489
         },
         {
           "url": "http://stream.radioparadise.com/rock-192",
@@ -4392,16 +4521,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Radio Paradise: Rock Mix (192k mp3)",
-          "latencyMs": 196,
-          "verifiedAt": "2026-12-09T11:40:45.003Z",
-          "score": 69781
+          "latencyMs": 153,
+          "verifiedAt": "2026-12-10T03:19:11.498Z",
+          "score": 69789
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:47.286Z",
+      "verifiedAt": "2026-12-10T03:19:13.619Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-rock.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-paradise-rock.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radioparadise.com/apple-touch-icon.png"
     },
@@ -4418,7 +4547,7 @@
       "qualityTier": "hq",
       "health": "ok",
       "best": {
-        "url": "https://ice2.somafm.com/spacestation-320-mp3",
+        "url": "https://ice5.somafm.com/spacestation-320-mp3",
         "codec": "MP3",
         "bitrate": 320,
         "sampling": 44100,
@@ -4428,15 +4557,15 @@
         "official": true,
         "source": "official",
         "identityConfidence": 100,
-        "finalUrl": "https://ice2.somafm.com/spacestation-320-mp3",
+        "finalUrl": "https://ice5.somafm.com/spacestation-320-mp3",
         "icyName": "Space Station Soma: Tune in, turn on, space out. Ambient and mid-tempo electronica. [SomaFM]",
-        "latencyMs": 564,
-        "verifiedAt": "2026-12-09T11:40:49.137Z",
-        "score": 85487
+        "latencyMs": 219,
+        "verifiedAt": "2026-12-10T03:19:12.506Z",
+        "score": 85556
       },
       "fallbacks": [
         {
-          "url": "https://ice6.somafm.com/spacestation-320-mp3",
+          "url": "https://ice4.somafm.com/spacestation-320-mp3",
           "codec": "MP3",
           "bitrate": 320,
           "sampling": 44100,
@@ -4446,14 +4575,14 @@
           "official": true,
           "source": "official",
           "identityConfidence": 100,
-          "finalUrl": "https://ice6.somafm.com/spacestation-320-mp3",
+          "finalUrl": "https://ice4.somafm.com/spacestation-320-mp3",
           "icyName": "Space Station Soma: Tune in, turn on, space out. Ambient and mid-tempo electronica. [SomaFM]",
-          "latencyMs": 741,
-          "verifiedAt": "2026-12-09T11:40:46.082Z",
-          "score": 85452
+          "latencyMs": 267,
+          "verifiedAt": "2026-12-10T03:19:12.287Z",
+          "score": 85547
         },
         {
-          "url": "https://ice5.somafm.com/spacestation-320-mp3",
+          "url": "https://ice2.somafm.com/spacestation-320-mp3",
           "codec": "MP3",
           "bitrate": 320,
           "sampling": 44100,
@@ -4463,11 +4592,11 @@
           "official": true,
           "source": "official",
           "identityConfidence": 100,
-          "finalUrl": "https://ice5.somafm.com/spacestation-320-mp3",
+          "finalUrl": "https://ice2.somafm.com/spacestation-320-mp3",
           "icyName": "Space Station Soma: Tune in, turn on, space out. Ambient and mid-tempo electronica. [SomaFM]",
-          "latencyMs": 2490,
-          "verifiedAt": "2026-12-09T11:40:48.572Z",
-          "score": 85102
+          "latencyMs": 484,
+          "verifiedAt": "2026-12-10T03:19:12.990Z",
+          "score": 85503
         },
         {
           "url": "http://ice4.somafm.com/spacestation-128-aac",
@@ -4480,16 +4609,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Space Station Soma from SomaFM.com [SomaFM]",
-          "latencyMs": 256,
-          "verifiedAt": "2026-12-09T11:40:52.053Z",
-          "score": 73469
+          "latencyMs": 164,
+          "verifiedAt": "2026-12-10T03:19:13.400Z",
+          "score": 73487
         }
       ],
       "candidatesChecked": 6,
-      "verifiedAt": "2026-12-09T11:40:52.286Z",
+      "verifiedAt": "2026-12-10T03:19:13.580Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-space.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-space.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://somafm.com/favicon.ico"
     },
@@ -4506,7 +4635,7 @@
       "qualityTier": "hq",
       "health": "ok",
       "best": {
-        "url": "https://ice6.somafm.com/seventies-320-mp3",
+        "url": "https://ice5.somafm.com/seventies-320-mp3",
         "codec": "MP3",
         "bitrate": 320,
         "sampling": 44100,
@@ -4516,11 +4645,11 @@
         "official": true,
         "source": "official",
         "identityConfidence": 100,
-        "finalUrl": "https://ice6.somafm.com/seventies-320-mp3",
+        "finalUrl": "https://ice5.somafm.com/seventies-320-mp3",
         "icyName": "Left Coast 70s: Mellow album rock from the Seventies. Yacht friendly. [SomaFM]",
-        "latencyMs": 172,
-        "verifiedAt": "2026-12-09T11:40:49.088Z",
-        "score": 85566
+        "latencyMs": 221,
+        "verifiedAt": "2026-12-10T03:19:12.554Z",
+        "score": 85556
       },
       "fallbacks": [
         {
@@ -4536,12 +4665,12 @@
           "identityConfidence": 100,
           "finalUrl": "https://ice6.somafm.com/seventies-320-mp3",
           "icyName": "Left Coast 70s: Mellow album rock from the Seventies. Yacht friendly. [SomaFM]",
-          "latencyMs": 181,
-          "verifiedAt": "2026-12-09T11:40:47.811Z",
-          "score": 85564
+          "latencyMs": 241,
+          "verifiedAt": "2026-12-10T03:19:12.795Z",
+          "score": 85552
         },
         {
-          "url": "https://ice5.somafm.com/seventies-320-mp3",
+          "url": "https://ice4.somafm.com/seventies-320-mp3",
           "codec": "MP3",
           "bitrate": 320,
           "sampling": 44100,
@@ -4551,11 +4680,11 @@
           "official": true,
           "source": "official",
           "identityConfidence": 100,
-          "finalUrl": "https://ice5.somafm.com/seventies-320-mp3",
+          "finalUrl": "https://ice4.somafm.com/seventies-320-mp3",
           "icyName": "Left Coast 70s: Mellow album rock from the Seventies. Yacht friendly. [SomaFM]",
-          "latencyMs": 1105,
-          "verifiedAt": "2026-12-09T11:40:48.916Z",
-          "score": 85379
+          "latencyMs": 261,
+          "verifiedAt": "2026-12-10T03:19:12.333Z",
+          "score": 85548
         },
         {
           "url": "http://ice4.somafm.com/seventies-128-mp3",
@@ -4568,16 +4697,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Left Coast 70s: Mellow album rock from the Seventies. Yacht friendly. [SomaFM]",
-          "latencyMs": 2342,
-          "verifiedAt": "2026-12-09T11:40:51.430Z",
-          "score": 62952
+          "latencyMs": 179,
+          "verifiedAt": "2026-12-10T03:19:12.974Z",
+          "score": 63384
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:51.843Z",
+      "verifiedAt": "2026-12-10T03:19:13.059Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-leftcoast.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-leftcoast.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://somafm.com/favicon.ico"
     },
@@ -4594,7 +4723,7 @@
       "qualityTier": "hq",
       "health": "ok",
       "best": {
-        "url": "https://ice6.somafm.com/bootliquor-320-mp3",
+        "url": "https://ice2.somafm.com/bootliquor-320-mp3",
         "codec": "MP3",
         "bitrate": 320,
         "sampling": 44100,
@@ -4604,15 +4733,15 @@
         "official": true,
         "source": "official",
         "identityConfidence": 100,
-        "finalUrl": "https://ice6.somafm.com/bootliquor-320-mp3",
+        "finalUrl": "https://ice2.somafm.com/bootliquor-320-mp3",
         "icyName": "Boot Liquor: Americana roots music for Cowhands, Cowpokes and Cowtippers. [SomaFM]",
-        "latencyMs": 255,
-        "verifiedAt": "2026-12-09T11:40:46.206Z",
-        "score": 85549
+        "latencyMs": 173,
+        "verifiedAt": "2026-12-10T03:19:13.937Z",
+        "score": 85565
       },
       "fallbacks": [
         {
-          "url": "https://ice2.somafm.com/bootliquor-320-mp3",
+          "url": "https://ice4.somafm.com/bootliquor-320-mp3",
           "codec": "MP3",
           "bitrate": 320,
           "sampling": 44100,
@@ -4622,11 +4751,11 @@
           "official": true,
           "source": "official",
           "identityConfidence": 100,
-          "finalUrl": "https://ice2.somafm.com/bootliquor-320-mp3",
+          "finalUrl": "https://ice4.somafm.com/bootliquor-320-mp3",
           "icyName": "Boot Liquor: Americana roots music for Cowhands, Cowpokes and Cowtippers. [SomaFM]",
-          "latencyMs": 617,
-          "verifiedAt": "2026-12-09T11:40:49.156Z",
-          "score": 85477
+          "latencyMs": 198,
+          "verifiedAt": "2026-12-10T03:19:13.545Z",
+          "score": 85560
         },
         {
           "url": "https://ice5.somafm.com/bootliquor-320-mp3",
@@ -4641,9 +4770,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://ice5.somafm.com/bootliquor-320-mp3",
           "icyName": "Boot Liquor: Americana roots music for Cowhands, Cowpokes and Cowtippers. [SomaFM]",
-          "latencyMs": 2333,
-          "verifiedAt": "2026-12-09T11:40:48.539Z",
-          "score": 85133
+          "latencyMs": 219,
+          "verifiedAt": "2026-12-10T03:19:13.764Z",
+          "score": 85556
         },
         {
           "url": "http://ice1.somafm.com/bootliquor-320-mp3",
@@ -4656,16 +4785,16 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Boot Liquor: Americana roots music for Cowhands, Cowpokes and Cowtippers. [SomaFM]",
-          "latencyMs": 284,
-          "verifiedAt": "2026-12-09T11:40:51.989Z",
-          "score": 82563
+          "latencyMs": 207,
+          "verifiedAt": "2026-12-10T03:19:14.573Z",
+          "score": 82579
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:51.989Z",
+      "verifiedAt": "2026-12-10T03:19:14.574Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-bootliquor.ico?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-somafm-bootliquor.ico?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://somafm.com/favicon.ico"
     },
@@ -4694,9 +4823,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radio-calico.com/calico",
         "icyName": "Radio Calico - lossless",
-        "latencyMs": 736,
-        "verifiedAt": "2026-12-09T11:40:46.531Z",
-        "score": 137253
+        "latencyMs": 494,
+        "verifiedAt": "2026-12-10T03:19:13.853Z",
+        "score": 137301
       },
       "fallbacks": [
         {
@@ -4711,30 +4840,14 @@
           "source": "official",
           "identityConfidence": 100,
           "finalUrl": "https://d3d4yli4hf5bmh.cloudfront.net/hls/aac_hifi.m3u8",
-          "latencyMs": 1886,
-          "verifiedAt": "2026-12-09T11:40:51.906Z",
-          "score": 83723
-        },
-        {
-          "url": "https://stream.radio-calico.com/calico",
-          "codec": "MP3",
-          "bitrate": 224,
-          "hls": 0,
-          "source": "radio-browser",
-          "identityConfidence": 92,
-          "stationuuid": "0a55298e-7589-4dde-9c85-b0960c87193f",
-          "finalUrl": "https://stream.radio-calico.com/calico",
-          "sampling": 44100,
-          "bitDepth": 0,
-          "icyName": "Radio Calico - lossless",
-          "latencyMs": 665,
-          "verifiedAt": "2026-12-09T11:40:52.571Z",
-          "score": 71827
+          "latencyMs": 240,
+          "verifiedAt": "2026-12-10T03:19:16.031Z",
+          "score": 84052
         },
         {
           "url": "https://stream.radio-calico.com/calico.mp3",
           "codec": "MP3",
-          "bitrate": 160,
+          "bitrate": 192,
           "sampling": 44100,
           "bitDepth": 0,
           "hls": 0,
@@ -4744,16 +4857,32 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radio-calico.com/calico.mp3",
           "icyName": "Radio Calico - 192kpbs",
-          "latencyMs": 3489,
-          "verifiedAt": "2026-12-09T11:40:50.020Z",
-          "score": 68902
+          "latencyMs": 1938,
+          "verifiedAt": "2026-12-10T03:19:15.791Z",
+          "score": 72412
+        },
+        {
+          "url": "https://stream.radio-calico.com/calico",
+          "codec": "MP3",
+          "bitrate": 160,
+          "hls": 0,
+          "source": "radio-browser",
+          "identityConfidence": 92,
+          "stationuuid": "0a55298e-7589-4dde-9c85-b0960c87193f",
+          "finalUrl": "https://stream.radio-calico.com/calico",
+          "sampling": 48000,
+          "bitDepth": 0,
+          "icyName": "Radio Calico - lossless",
+          "latencyMs": 570,
+          "verifiedAt": "2026-12-10T03:19:16.601Z",
+          "score": 65446
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:52.571Z",
+      "verifiedAt": "2026-12-10T03:19:16.601Z",
       "tags": "pop,rock",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-calico.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-calico.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radio-calico.com/wp-content/uploads/2023/01/RadioCalicoLogo-100.png"
     },
@@ -4784,15 +4913,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.kalx.berkeley.edu:8443/kalx.flac",
         "icyName": "kalx-flac",
-        "latencyMs": 1951,
-        "verifiedAt": "2026-12-09T11:40:49.370Z",
-        "score": 128620
+        "latencyMs": 1407,
+        "verifiedAt": "2026-12-10T03:19:16.779Z",
+        "score": 128729
       },
       "fallbacks": [
         {
           "url": "https://stream.kalx.berkeley.edu:8443/kalx-320.aac",
           "codec": "AAC",
-          "bitrate": 325,
+          "bitrate": 320,
           "sampling": 48000,
           "bitDepth": 0,
           "hls": 0,
@@ -4802,15 +4931,15 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.kalx.berkeley.edu:8443/kalx-320.aac",
           "icyName": "kalx-320-aac",
-          "latencyMs": 3178,
-          "verifiedAt": "2026-12-09T11:40:52.548Z",
-          "score": 95464
+          "latencyMs": 1060,
+          "verifiedAt": "2026-12-10T03:19:17.839Z",
+          "score": 95388
         },
         {
           "url": "https://stream.kalx.berkeley.edu:8443/kalx-256.mp3",
           "codec": "MP3",
-          "bitrate": 48,
-          "sampling": 16000,
+          "bitrate": 256,
+          "sampling": 48000,
           "bitDepth": 0,
           "hls": 0,
           "trusted": true,
@@ -4819,16 +4948,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.kalx.berkeley.edu:8443/kalx-256.mp3",
           "icyName": "kalx-256-mp3",
-          "latencyMs": 1211,
-          "verifiedAt": "2026-12-09T11:40:53.759Z",
-          "score": 58158
+          "latencyMs": 1195,
+          "verifiedAt": "2026-12-10T03:19:19.034Z",
+          "score": 78961
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:53.759Z",
+      "verifiedAt": "2026-12-10T03:19:19.034Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-kalx.gif?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-kalx.gif?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.kalx.berkeley.edu/wp-content/uploads/2023/11/cropped-favicon-1-180x180.gif"
     },
@@ -4857,11 +4986,28 @@
         "identityConfidence": 100,
         "finalUrl": "https://secure.live-streams.nl/flac.ogg",
         "icyName": "Intense Radio - We love Dance #HQ# FLAC",
-        "latencyMs": 2105,
-        "verifiedAt": "2026-12-09T11:40:49.923Z",
-        "score": 128589
+        "latencyMs": 1278,
+        "verifiedAt": "2026-12-10T03:19:15.394Z",
+        "score": 128754
       },
       "fallbacks": [
+        {
+          "url": "https://intenseradio.live-streams.nl/live",
+          "codec": "MP3",
+          "bitrate": 256,
+          "sampling": 44100,
+          "bitDepth": 0,
+          "hls": 0,
+          "trusted": true,
+          "official": false,
+          "source": "curated",
+          "identityConfidence": 100,
+          "finalUrl": "https://intenseradio.live-streams.nl/live",
+          "icyName": "Intense Radio - We love Dance 256K",
+          "latencyMs": 1039,
+          "verifiedAt": "2026-12-10T03:19:16.432Z",
+          "score": 77492
+        },
         {
           "url": "http://stream.intenseradio.net:8000/live",
           "source": "iprd",
@@ -4873,9 +5019,9 @@
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Intense Radio - We love Dance 256K",
-          "latencyMs": 649,
-          "verifiedAt": "2026-12-09T11:40:54.641Z",
-          "score": 76090
+          "latencyMs": 803,
+          "verifiedAt": "2026-12-10T03:19:18.451Z",
+          "score": 76059
         },
         {
           "url": "http://secure.live-streams.nl/flac.flac",
@@ -4883,38 +5029,21 @@
           "identityConfidence": 94,
           "finalUrl": "http://secure.live-streams.nl/flac.flac",
           "codec": "MP3",
-          "bitrate": 192,
-          "sampling": 48000,
+          "bitrate": 128,
+          "sampling": 32000,
           "bitDepth": 0,
           "hls": 0,
           "icyName": "Intense Radio - We love Dance #HQ# FLAC",
-          "latencyMs": 1234,
-          "verifiedAt": "2026-12-09T11:40:53.992Z",
-          "score": 69573
-        },
-        {
-          "url": "https://intenseradio.live-streams.nl/live",
-          "codec": "MP3",
-          "bitrate": 48,
-          "sampling": 22050,
-          "bitDepth": 0,
-          "hls": 0,
-          "trusted": true,
-          "official": false,
-          "source": "curated",
-          "identityConfidence": 100,
-          "finalUrl": "https://intenseradio.live-streams.nl/live",
-          "icyName": "Intense Radio - We love Dance 256K",
-          "latencyMs": 2835,
-          "verifiedAt": "2026-12-09T11:40:52.758Z",
-          "score": 56333
+          "latencyMs": 1215,
+          "verifiedAt": "2026-12-10T03:19:17.647Z",
+          "score": 63177
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:54.641Z",
+      "verifiedAt": "2026-12-10T03:19:18.451Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-intense-radio.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-intense-radio.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.intenseradio.net/assets/img/favicon-32.png"
     },
@@ -4943,9 +5072,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.tnm-radio.eu/ultra",
         "icyName": "TNM Radio (Ultra)",
-        "latencyMs": 4095,
-        "verifiedAt": "2026-12-09T11:40:53.107Z",
-        "score": 136581
+        "latencyMs": 2147,
+        "verifiedAt": "2026-12-10T03:19:16.498Z",
+        "score": 136971
       },
       "fallbacks": [
         {
@@ -4961,16 +5090,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.tnm-radio.eu/high",
           "icyName": "TNM Radio (High)",
-          "latencyMs": 2022,
-          "verifiedAt": "2026-12-09T11:40:55.130Z",
-          "score": 88896
+          "latencyMs": 1837,
+          "verifiedAt": "2026-12-10T03:19:18.335Z",
+          "score": 88933
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:55.130Z",
+      "verifiedAt": "2026-12-10T03:19:18.335Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-tnm-radio.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-tnm-radio.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.tnm-radio.eu/wp-includes/images/w-logo-gray-white-bg.png"
     },
@@ -5000,9 +5129,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://frequence3.net-radio.fr/frequence3.flac",
         "icyName": "FREQUENCE 3 - Une Rafale de Tubes sans pub et en FLAC !",
-        "latencyMs": 2677,
-        "verifiedAt": "2026-12-09T11:40:52.487Z",
-        "score": 128865
+        "latencyMs": 836,
+        "verifiedAt": "2026-12-10T03:19:15.629Z",
+        "score": 129233
       },
       "fallbacks": [
         {
@@ -5018,9 +5147,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3-256.mp3",
           "icyName": "FREQUENCE 3 - Une Rafale de Tubes sans pub en HD !",
-          "latencyMs": 969,
-          "verifiedAt": "2026-12-09T11:40:53.456Z",
-          "score": 79006
+          "latencyMs": 872,
+          "verifiedAt": "2026-12-10T03:19:16.501Z",
+          "score": 79026
         },
         {
           "url": "http://hd.stream.frequence3.net/frequence3-256.mp3",
@@ -5034,14 +5163,14 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "FREQUENCE 3 - Une Rafale de Tubes sans pub en HD !",
-          "latencyMs": 793,
-          "verifiedAt": "2026-12-09T11:40:54.249Z",
-          "score": 75001
+          "latencyMs": 633,
+          "verifiedAt": "2026-12-10T03:19:17.134Z",
+          "score": 75033
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3-64.aac",
           "codec": "AAC",
-          "bitrate": 65,
+          "bitrate": 63,
           "sampling": 22050,
           "bitDepth": 0,
           "hls": 0,
@@ -5051,16 +5180,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3-64.aac",
           "icyName": "FREQUENCE 3 - Une Rafale de Tubes sans pub !",
-          "latencyMs": 590,
-          "verifiedAt": "2026-12-09T11:40:54.839Z",
-          "score": 69982
+          "latencyMs": 516,
+          "verifiedAt": "2026-12-10T03:19:17.650Z",
+          "score": 69797
         }
       ],
       "candidatesChecked": 5,
-      "verifiedAt": "2026-12-09T11:40:55.469Z",
+      "verifiedAt": "2026-12-10T03:19:18.267Z",
       "tags": "",
       "language": "french",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.frequence3.com/wp-content/uploads/2024/03/logo-F3-jaune-4000px-300x300.png"
     },
@@ -5090,15 +5219,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://frequence3.net-radio.fr/frequence3urban.flac",
         "icyName": "FREQUENCE 3 URBAN - Le meilleur son Hip Hop, Rap et R'n'B sans pub",
-        "latencyMs": 2748,
-        "verifiedAt": "2026-12-09T11:40:52.480Z",
-        "score": 136850
+        "latencyMs": 886,
+        "verifiedAt": "2026-12-10T03:19:15.778Z",
+        "score": 137223
       },
       "fallbacks": [
         {
           "url": "https://frequence3.net-radio.fr/frequence3urban-64.aac",
           "codec": "AAC",
-          "bitrate": 63,
+          "bitrate": 64,
           "sampling": 22050,
           "bitDepth": 0,
           "hls": 0,
@@ -5108,9 +5237,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3urban-64.aac",
           "icyName": "FREQUENCE 3 URBAN (AAC+) - Le meilleur son Hip Hop, Rap et R'n'B sans pub",
-          "latencyMs": 649,
-          "verifiedAt": "2026-12-09T11:40:54.025Z",
-          "score": 69770
+          "latencyMs": 884,
+          "verifiedAt": "2026-12-10T03:19:17.475Z",
+          "score": 69823
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3urban-256.mp3",
@@ -5125,9 +5254,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3urban-256.mp3",
           "icyName": "FREQUENCE 3 URBAN - Le meilleur son Hip Hop, Rap et R'n'B sans pub",
-          "latencyMs": 895,
-          "verifiedAt": "2026-12-09T11:40:53.376Z",
-          "score": 69421
+          "latencyMs": 812,
+          "verifiedAt": "2026-12-10T03:19:16.590Z",
+          "score": 69438
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3urban-128.mp3",
@@ -5141,16 +5270,16 @@
           "sampling": 44100,
           "bitDepth": 0,
           "icyName": "FREQUENCE 3 URBAN - Le meilleur son Hip Hop, Rap et R'n'B sans pub",
-          "latencyMs": 639,
-          "verifiedAt": "2026-12-09T11:40:54.663Z",
-          "score": 65432
+          "latencyMs": 565,
+          "verifiedAt": "2026-12-10T03:19:18.040Z",
+          "score": 65447
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:40:54.664Z",
+      "verifiedAt": "2026-12-10T03:19:18.040Z",
       "tags": "pop,urban",
       "language": "french",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-urban.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-urban.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.frequence3.com/wp-content/uploads/2024/03/logo-F3-jaune-4000px-300x300.png"
     },
@@ -5180,15 +5309,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://frequence3.net-radio.fr/frequence3gold.flac",
         "icyName": "FREQUENCE 3 GOLD - Le meilleur son des annÃ©es 80, 90 sans pub !",
-        "latencyMs": 2101,
-        "verifiedAt": "2026-12-09T11:40:52.719Z",
-        "score": 136980
+        "latencyMs": 808,
+        "verifiedAt": "2026-12-10T03:19:15.715Z",
+        "score": 137238
       },
       "fallbacks": [
         {
           "url": "https://frequence3.net-radio.fr/frequence3gold.aac",
           "codec": "AAC",
-          "bitrate": 66,
+          "bitrate": 63,
           "sampling": 22050,
           "bitDepth": 0,
           "hls": 0,
@@ -5198,9 +5327,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3gold.aac",
           "icyName": "FREQUENCE 3 GOLD - Le meilleur son des annÃ©es 80, 90 sans pub !",
-          "latencyMs": 889,
-          "verifiedAt": "2026-12-09T11:40:53.609Z",
-          "score": 70022
+          "latencyMs": 867,
+          "verifiedAt": "2026-12-10T03:19:16.582Z",
+          "score": 69727
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3gold.mp3",
@@ -5215,16 +5344,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3gold.mp3",
           "icyName": "FREQUENCE 3 GOLD - Le meilleur son des annÃ©es 80, 90 sans pub !",
-          "latencyMs": 974,
-          "verifiedAt": "2026-12-09T11:40:54.582Z",
-          "score": 69405
+          "latencyMs": 587,
+          "verifiedAt": "2026-12-10T03:19:17.169Z",
+          "score": 69483
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:54.582Z",
+      "verifiedAt": "2026-12-10T03:19:17.170Z",
       "tags": "pop",
       "language": "french",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-gold.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-gold.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.frequence3.com/wp-content/uploads/2024/03/logo-F3-jaune-4000px-300x300.png"
     },
@@ -5254,9 +5383,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://frequence3.net-radio.fr/frequence3dance.flac",
         "icyName": "FREQUENCE 3 DANCE - Le meilleur son House et Dance sans pub !",
-        "latencyMs": 1066,
-        "verifiedAt": "2026-12-09T11:40:53.249Z",
-        "score": 137187
+        "latencyMs": 535,
+        "verifiedAt": "2026-12-10T03:19:16.766Z",
+        "score": 137293
       },
       "fallbacks": [
         {
@@ -5272,9 +5401,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3dance.aac",
           "icyName": "FREQUENCE 3 DANCE - Le meilleur son House et Dance sans pub !",
-          "latencyMs": 636,
-          "verifiedAt": "2026-12-09T11:40:53.885Z",
-          "score": 69873
+          "latencyMs": 891,
+          "verifiedAt": "2026-12-10T03:19:17.657Z",
+          "score": 69822
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3dance.mp3",
@@ -5289,16 +5418,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3dance.mp3",
           "icyName": "FREQUENCE 3 DANCE - Le meilleur son House et Dance sans pub !",
-          "latencyMs": 504,
-          "verifiedAt": "2026-12-09T11:40:54.389Z",
-          "score": 69499
+          "latencyMs": 580,
+          "verifiedAt": "2026-12-10T03:19:18.237Z",
+          "score": 69484
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:54.389Z",
+      "verifiedAt": "2026-12-10T03:19:18.237Z",
       "tags": "dance,pop",
       "language": "french",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-dance.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-dance.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.frequence3.com/wp-content/uploads/2024/03/logo-F3-jaune-4000px-300x300.png"
     },
@@ -5328,15 +5457,15 @@
         "identityConfidence": 100,
         "finalUrl": "https://frequence3.net-radio.fr/frequence3world.flac",
         "icyName": "FREQUENCE 3 WORLD - La radio qui vous fait voyager...",
-        "latencyMs": 1001,
-        "verifiedAt": "2026-12-09T11:40:53.314Z",
-        "score": 137200
+        "latencyMs": 535,
+        "verifiedAt": "2026-12-10T03:19:16.910Z",
+        "score": 137293
       },
       "fallbacks": [
         {
           "url": "https://frequence3.net-radio.fr/frequence3world.aac",
           "codec": "AAC",
-          "bitrate": 64,
+          "bitrate": 63,
           "sampling": 22050,
           "bitDepth": 0,
           "hls": 0,
@@ -5346,9 +5475,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3world.aac",
           "icyName": "FREQUENCE 3 WORLD - La radio qui vous fait voyager...",
-          "latencyMs": 616,
-          "verifiedAt": "2026-12-09T11:40:53.931Z",
-          "score": 69877
+          "latencyMs": 580,
+          "verifiedAt": "2026-12-10T03:19:17.491Z",
+          "score": 69784
         },
         {
           "url": "https://frequence3.net-radio.fr/frequence3world.mp3",
@@ -5363,16 +5492,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://frequence3.net-radio.fr/frequence3world.mp3",
           "icyName": "FREQUENCE 3 WORLD - La radio qui vous fait voyager...",
-          "latencyMs": 646,
-          "verifiedAt": "2026-12-09T11:40:54.577Z",
-          "score": 69471
+          "latencyMs": 487,
+          "verifiedAt": "2026-12-10T03:19:17.978Z",
+          "score": 69503
         }
       ],
       "candidatesChecked": 3,
-      "verifiedAt": "2026-12-09T11:40:54.577Z",
+      "verifiedAt": "2026-12-10T03:19:17.978Z",
       "tags": "pop,world",
       "language": "french",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-world.webp?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-frequence-3-world.webp?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.frequence3.com/wp-content/uploads/2024/03/logo-F3-jaune-4000px-300x300.png"
     },
@@ -5403,9 +5532,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://stream.radioabf.com/abf-uhd.flac",
         "icyName": "Radio ABF",
-        "latencyMs": 954,
-        "verifiedAt": "2026-12-09T11:40:53.555Z",
-        "score": 129209
+        "latencyMs": 1007,
+        "verifiedAt": "2026-12-10T03:19:17.929Z",
+        "score": 129199
       },
       "fallbacks": [
         {
@@ -5421,9 +5550,9 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radioabf.com/abf-hd.mp3",
           "icyName": "Radio ABF",
-          "latencyMs": 1575,
-          "verifiedAt": "2026-12-09T11:40:55.131Z",
-          "score": 85285
+          "latencyMs": 1552,
+          "verifiedAt": "2026-12-10T03:19:19.481Z",
+          "score": 85290
         },
         {
           "url": "https://stream.radioabf.com/abf-sd.mp3",
@@ -5438,16 +5567,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://stream.radioabf.com/abf-sd.mp3",
           "icyName": "Radio ABF",
-          "latencyMs": 2347,
-          "verifiedAt": "2026-12-09T11:40:57.478Z",
-          "score": 65931
+          "latencyMs": 2254,
+          "verifiedAt": "2026-12-10T03:19:21.736Z",
+          "score": 65949
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:41:02.978Z",
+      "verifiedAt": "2026-12-10T03:19:27.237Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-abf.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radio-abf.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://radioabf.com/logo-abf.png"
     },
@@ -5477,9 +5606,9 @@
         "identityConfidence": 100,
         "finalUrl": "https://icecast.radiosega.net/rs-flac.ogg",
         "icyName": "RadioSEGA (FLAC)",
-        "latencyMs": 2127,
-        "verifiedAt": "2026-12-09T11:40:55.443Z",
-        "score": 128975
+        "latencyMs": 1520,
+        "verifiedAt": "2026-12-10T03:19:19.500Z",
+        "score": 129096
       },
       "fallbacks": [
         {
@@ -5495,16 +5624,16 @@
           "identityConfidence": 100,
           "finalUrl": "https://icecast.radiosega.net/live",
           "icyName": "RadioSEGA (HE-AAC v2)",
-          "latencyMs": 2649,
-          "verifiedAt": "2026-12-09T11:40:58.092Z",
-          "score": 77470
+          "latencyMs": 2538,
+          "verifiedAt": "2026-12-10T03:19:22.039Z",
+          "score": 77492
         }
       ],
       "candidatesChecked": 2,
-      "verifiedAt": "2026-12-09T11:40:58.092Z",
+      "verifiedAt": "2026-12-10T03:19:22.039Z",
       "tags": "",
       "language": "",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radiosega.png?v=2026-12-09T11%3A41%3A04.822Z",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/arasjuska/top-radio-provider@master/dist/logos/hq-radiosega.png?v=2026-12-10T03%3A19%3A29.012Z",
       "logoSource": "provider-cache",
       "originalLogoUrl": "https://www.radiosega.net/_images/icons/apple-touch-icon.png"
     },
@@ -5533,9 +5662,9 @@
         "identityConfidence": 100,
         "finalUrl": "http://progressieverock.nl:8080/flac",
         "icyName": "Progressieve Rock (flac +/- 900kbit/s)",
-        "latencyMs": 3126,
-        "verifiedAt": "2026-12-09T11:40:57.243Z",
-        "score": 128385
+        "latencyMs": 3064,
+        "verifiedAt": "2026-12-10T03:19:21.357Z",
+        "score": 128397
       },
       "fallbacks": [
         {
@@ -5551,9 +5680,9 @@
           "identityConfidence": 100,
           "finalUrl": "http://progressieverock.nl:8080/luisteren",
           "icyName": "Progressieve Rock (mp3 320kbit/s)",
-          "latencyMs": 1501,
-          "verifiedAt": "2026-12-09T11:40:58.744Z",
-          "score": 85300
+          "latencyMs": 1587,
+          "verifiedAt": "2026-12-10T03:19:22.943Z",
+          "score": 85283
         },
         {
           "url": "http://progressieverock.nl:8080/luisteren",
@@ -5567,15 +5696,15 @@
           "sampling": 48000,
           "bitDepth": 0,
           "icyName": "Progressieve Rock (mp3 320kbit/s)",
-          "latencyMs": 2039,
-          "verifiedAt": "2026-12-09T11:41:00.783Z",
-          "score": 81152
+          "latencyMs": 1998,
+          "verifiedAt": "2026-12-10T03:19:24.941Z",
+          "score": 81160
         },
         {
           "url": "http://progressieverock.nl:8080/tablet",
           "codec": "MP3",
-          "bitrate": 8,
-          "sampling": 8000,
+          "bitrate": 16,
+          "sampling": 12000,
           "bitDepth": 0,
           "hls": 0,
           "trusted": true,
@@ -5584,13 +5713,13 @@
           "identityConfidence": 100,
           "finalUrl": "http://progressieverock.nl:8080/tablet",
           "icyName": "Progressieve Rock (opus 96kbit/s)",
-          "latencyMs": 4039,
-          "verifiedAt": "2026-12-09T11:41:04.822Z",
-          "score": 53592
+          "latencyMs": 4071,
+          "verifiedAt": "2026-12-10T03:19:29.012Z",
+          "score": 54386
         }
       ],
       "candidatesChecked": 4,
-      "verifiedAt": "2026-12-09T11:41:04.822Z",
+      "verifiedAt": "2026-12-10T03:19:29.012Z",
       "tags": "",
       "language": "",
       "logoUrl": "",
